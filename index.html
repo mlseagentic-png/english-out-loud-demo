@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Out Loud</title>
+<meta name="description" content="Spoken English practice for everyday life in Australia: small talk, phone calls, and the doctor and pharmacy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10202f);--ink:light-dark(#142c42,#eef5fa);--soft:light-dark(#4b6072,#b3c5d3);--line:light-dark(#c9d8e3,#35506a);--wash:light-dark(#e2f3fb,#1a3146);--pop:light-dark(#c93a1d,#ff8a68);--onpop:light-dark(#fff,#2a0d04);--sky1:light-dark(#6cc3e8,#0c1c33);--sky2:light-dark(#d9f1f6,#35507c);--sun:light-dark(#fff3b8,#f3ecd0);--leaf:light-dark(#4f8f5b,#24503f);--leaf2:light-dark(#3a7248,#1a3c31);--wall:light-dark(#fbeedd,#50566f);--roof:light-dark(#cf5a3c,#7a3a38);--roof2:light-dark(#a94329,#592b2d);--glass:light-dark(#8ec5da,#ffd98a);--wood:light-dark(#b98a62,#5d4a45);--wood2:light-dark(#9a6f4b,#483936);--wood3:light-dark(#d3a67c,#74605a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,5vw,38px)}h3{font-size:21px}p{margin:0;max-width:62ch}
+button,input{font:inherit;color:inherit}button{min-height:46px;padding:10px 18px;border:2px solid var(--ink);border-radius:12px;background:transparent;font-weight:600;cursor:pointer}
+button:hover{background:var(--wash)}button:disabled{opacity:.45;cursor:default}
+button.go{background:var(--pop);border-color:var(--pop);color:var(--onpop)}button.go:hover{filter:brightness(1.07)}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.soft{color:var(--soft)}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#scene{position:relative;background:var(--sky1);overflow:hidden}
+#scene svg{display:block;width:100%;height:clamp(270px,44vh,430px)}
+body.in #scene svg{height:clamp(170px,27vh,260px)}
+#title{position:absolute;left:max(5vw,16px);top:20px;color:light-dark(#0d2438,#fff);max-width:58%}
+#title h1{font-size:clamp(32px,6vw,52px)}#title p{font-weight:500;margin-top:6px;max-width:250px}
+body.in #title p{display:none}body.in #title h1{font-size:24px}
+#tail{animation:sway 3s ease-in-out infinite alternate;transform-origin:262px 226px}@keyframes sway{to{transform:rotate(9deg)}}
+.waves{opacity:0}.talking .waves{opacity:1;animation:pulse .7s infinite alternate}@keyframes pulse{to{opacity:.35}}
+nav{display:flex;gap:4px;padding:0 max(5vw,16px);background:var(--wash)}
+nav button{flex:1;border:0;border-radius:0;min-height:48px;padding:6px 2px;font-size:14px;border-bottom:4px solid var(--line);color:var(--soft)}
+nav button.done{border-color:var(--ink)}nav button[aria-current]{border-color:var(--pop);color:var(--ink)}
+@media(max-width:640px){nav button{font-size:0}nav button[aria-current]{flex:4;font-size:15px}}
+</style>
+<header id="scene">
+<svg id="art-fence" viewBox="0 0 900 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Robin, your neighbour, leaning on a wooden fence beside a grey cat">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
+<rect x="-600" width="2100" height="400" fill="url(#g)"/><circle cx="800" cy="70" r="34" fill="var(--sun)"/>
+<path d="M-600 250Q-300 190 0 235T500 220T1500 230V400H-600Z" fill="var(--leaf)" opacity=".45"/>
+<g transform="translate(490 -6)"><path d="M88 330C98 250 84 190 112 120l14 4C112 190 120 250 122 330Z" fill="var(--wall)"/><path d="M108 190L60 130" stroke="var(--wall)" stroke-width="9"/>
+<path d="M20 130C-20 80 40 40 84 62C100 10 190 14 196 62C250 62 246 130 196 136C160 166 70 166 20 130Z" fill="var(--leaf)"/><path d="M20 130C50 142 160 130 220 92C240 112 226 134 196 136C160 166 70 166 20 130Z" fill="var(--leaf2)"/></g>
+<path d="M620 180H880V330H620Z" fill="var(--wall)"/><path d="M590 188L665 112H838L912 188Z" fill="var(--roof)"/><path d="M590 188H912L905 200H597Z" fill="var(--roof2)"/><path d="M790 90h24v40h-24z" fill="var(--roof2)"/>
+<path d="M660 215h74v58h-74z" fill="var(--glass)"/><path d="M697 215v58M660 244h74" stroke="var(--wall)" stroke-width="5"/><path d="M790 215h54v110h-54z" fill="var(--roof2)"/>
+<!-- Robin -->
+<path d="M400 330C396 250 418 214 470 210C524 214 546 250 542 330Z" fill="light-dark(#1f5f8b,#3a78a6)"/><path d="M498 213C532 222 545 254 542 330H506C516 280 512 240 498 213Z" fill="light-dark(#174a6e,#2b5f86)"/>
+<path d="M454 186h32v30q-16 14-32 0z" fill="#b97a56"/><ellipse cx="470" cy="162" rx="33" ry="37" fill="#d39a74"/><path d="M487 131q18 14 16 36q-4 26-28 32q20-30 12-68z" fill="#b97a56"/>
+<path d="M440 150q-10 26 2 48q8-6 6-20zM500 150q10 26-2 48q-8-6-6-20z" fill="#5b3a2a"/>
+<circle cx="457" cy="164" r="3.4" fill="#2a1a14"/><circle cx="482" cy="164" r="3.4" fill="#2a1a14"/><path d="M456 180q14 13 27 0q-13 5-27 0z" fill="#fff" stroke="#7c3a2c" stroke-width="2"/>
+<path d="M408 144Q470 118 532 144Q470 158 408 144Z" fill="#e3c37f"/><path d="M438 138Q440 98 470 100Q500 98 502 138Q470 148 438 138Z" fill="#eed399"/><path d="M438 132q32 12 64 0v8q-32 10-64 0z" fill="#a94329"/>
+<!-- cat -->
+<g fill="light-dark(#77818c,#8f9aa7)"><path id="tail" d="M262 226C232 230 226 262 236 292q5 8 10 2C240 264 246 244 270 240Z"/><path d="M256 244C254 206 280 190 306 200C326 206 330 226 328 244Z"/><circle cx="318" cy="190" r="21"/><path d="M299 182l1-24 16 13zM323 170l15-13 1 24z"/></g>
+<circle cx="312" cy="189" r="2.8" fill="#142c42"/><circle cx="326" cy="189" r="2.8" fill="#142c42"/><path d="M317 196h5l-2.500 3z" fill="#e89a9a"/>
+<g id="fence"></g>
+<path d="M398 262C404 236 424 238 440 250L500 250C520 236 540 240 544 262Q470 276 398 262Z" fill="light-dark(#2a74a6,#4a8cbc)"/><path d="M452 250h38q8 8 0 15h-38q-9-8 0-15z" fill="#d39a74"/>
+<g class="waves" fill="none" stroke="light-dark(#0d2438,#fff)" stroke-width="6" stroke-linecap="round"><path d="M548 158q12 14 0 28M566 146q22 26 0 52"/></g>
+</svg>
+<svg id="art-phone" hidden viewBox="0 0 900 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A ringing phone on a kitchen bench beside a notepad and a mug">
+<rect x="-600" width="2100" height="400" fill="light-dark(#ffd25e,#2b2746)"/>
+<path d="M770 60h230v190H770z" fill="light-dark(#fff,#4a4470)"/><path d="M782 72h206v166H782z" fill="var(--sky2)"/><path d="M782 200q60-50 110-14t96-10v62H782z" fill="var(--leaf)"/><path d="M880 72v166" stroke="light-dark(#fff,#4a4470)" stroke-width="10"/>
+<path d="M600 118h116v128H600z" fill="light-dark(#fffaf0,#c9c4e0)"/><path d="M600 118h116v30H600z" fill="var(--roof)"/><g fill="light-dark(#b9c6cf,#8a85ab)"><path d="M612 160h16v14h-16zM637 160h16v14h-16zM662 160h16v14h-16zM687 160h16v14h-16zM612 184h16v14h-16zM637 184h16v14h-16zM687 184h16v14h-16zM612 208h16v14h-16zM637 208h16v14h-16zM662 208h16v14h-16z"/></g><circle cx="670" cy="191" r="13" fill="none" stroke="var(--roof)" stroke-width="5"/><path d="M632 110v16M684 110v16" stroke="#142c42" stroke-width="6" stroke-linecap="round"/>
+<path d="M-600 316H1500V400H-600z" fill="var(--wood)"/><path d="M-600 316H1500v12H-600z" fill="var(--wood3)"/><path d="M-600 384H1500v16H-600z" fill="var(--wood2)"/>
+<path d="M388 352h150l26 14H372z" fill="var(--wood2)"/><path d="M420 344h80l14 14h-108z" fill="light-dark(#7d8a96,#8f93b5)"/>
+<rect x="396" y="112" width="128" height="238" rx="22" fill="#142c42"/><path d="M502 112q22 0 22 22v194q0 22-22 22h-7V112z" fill="#0b1a29"/><rect x="405" y="122" width="108" height="218" rx="14" fill="light-dark(#1f5f8b,#2d6a9a)"/><rect x="440" y="128" width="38" height="8" rx="4" fill="#0b1a29"/>
+<circle cx="459" cy="184" r="29" fill="#d9f1f6"/><circle cx="459" cy="176" r="10" fill="#1f5f8b"/><path d="M440 204q19-28 38 0q-19 16-38 0z" fill="#1f5f8b"/><path d="M430 232h58" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M443 250h32" stroke="#9fd0e6" stroke-width="6" stroke-linecap="round"/>
+<circle cx="459" cy="300" r="21" fill="#e2492a"/><path d="M446 304q13-13 26 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="waves" fill="none" stroke="light-dark(#0d2438,#fff)" stroke-width="6" stroke-linecap="round"><path d="M540 168q14 18 0 36M560 154q24 32 0 64M380 168q-14 18 0 36M360 154q-24 32 0 64"/></g>
+<path d="M196 374L226 300H340L322 374Z" fill="light-dark(#fffaf0,#d8d4ea)"/><path d="M226 300H340l-3 12H221z" fill="var(--roof)"/><path d="M230 328h84M224 343h70M218 358h56" stroke="#7c94a6" stroke-width="4" stroke-linecap="round"/><path d="M296 366L352 312" stroke="#142c42" stroke-width="8" stroke-linecap="round"/><path d="M296 366l-8 7 3-11z" fill="#142c42"/>
+<path d="M596 296h66v52q0 16-16 16h-34q-16 0-16-16z" fill="var(--roof)"/><path d="M644 296h18v52q0 16-16 16h-8q8-20 6-68z" fill="var(--roof2)"/><path d="M662 308q26-2 24 18t-24 18" fill="none" stroke="var(--roof2)" stroke-width="9"/><ellipse cx="629" cy="297" rx="33" ry="7" fill="#5b3a2a"/>
+</svg>
+<svg id="art-doctor" hidden viewBox="0 0 900 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A pharmacist in a white coat behind a counter, with shelves of medicine and a paper bag">
+<rect x="-600" width="2100" height="400" fill="light-dark(#f7a99a,#4a2b45)"/>
+<path d="M540 60H1500V320H540z" fill="light-dark(#fde3dc,#38213a)"/><rect x="560" y="92" width="34" height="48" rx="5" fill="#2a74a6"/><rect x="560" y="111" width="34" height="13" fill="light-dark(#fff,#d6d2ea)"/><rect x="600" y="104" width="46" height="36" rx="3" fill="#e2a72e"/><rect x="600" y="118" width="46" height="10" fill="light-dark(#fff,#d6d2ea)"/><rect x="652" y="84" width="28" height="56" rx="8" fill="#cf5a3c"/><rect x="652" y="106" width="28" height="16" fill="light-dark(#fff,#d6d2ea)"/><rect x="690" y="96" width="40" height="44" rx="3" fill="#2a74a6"/><rect x="690" y="114" width="40" height="12" fill="light-dark(#fff,#d6d2ea)"/><rect x="738" y="88" width="30" height="52" rx="8" fill="#e2a72e"/><rect x="738" y="109" width="30" height="15" fill="light-dark(#fff,#d6d2ea)"/><rect x="776" y="100" width="48" height="40" rx="3" fill="#cf5a3c"/><rect x="776" y="116" width="48" height="11" fill="light-dark(#fff,#d6d2ea)"/><rect x="834" y="86" width="30" height="54" rx="8" fill="#2a74a6"/><rect x="834" y="108" width="30" height="15" fill="light-dark(#fff,#d6d2ea)"/><rect x="872" y="100" width="46" height="40" rx="3" fill="#e2a72e"/><rect x="872" y="116" width="46" height="11" fill="light-dark(#fff,#d6d2ea)"/><rect x="560" y="186" width="44" height="40" rx="3" fill="#cf5a3c"/><rect x="560" y="202" width="44" height="11" fill="light-dark(#fff,#d6d2ea)"/><rect x="612" y="172" width="30" height="54" rx="8" fill="#2a74a6"/><rect x="612" y="194" width="30" height="15" fill="light-dark(#fff,#d6d2ea)"/><rect x="650" y="182" width="36" height="44" rx="3" fill="#e2a72e"/><rect x="650" y="200" width="36" height="12" fill="light-dark(#fff,#d6d2ea)"/><rect x="694" y="170" width="28" height="56" rx="8" fill="#cf5a3c"/><rect x="694" y="192" width="28" height="16" fill="light-dark(#fff,#d6d2ea)"/><rect x="730" y="186" width="50" height="40" rx="3" fill="#2a74a6"/><rect x="730" y="202" width="50" height="11" fill="light-dark(#fff,#d6d2ea)"/><rect x="790" y="172" width="30" height="54" rx="8" fill="#e2a72e"/><rect x="790" y="194" width="30" height="15" fill="light-dark(#fff,#d6d2ea)"/><rect x="828" y="182" width="42" height="44" rx="3" fill="#cf5a3c"/><rect x="828" y="200" width="42" height="12" fill="light-dark(#fff,#d6d2ea)"/><rect x="878" y="174" width="30" height="52" rx="8" fill="#2a74a6"/><rect x="878" y="195" width="30" height="15" fill="light-dark(#fff,#d6d2ea)"/><path d="M540 140H1500v12H540zM540 226H1500v12H540zM540 52H1500v12H540zM540 52h12v268h-12z" fill="light-dark(#fff,#7a6488)"/>
+<path d="M352 340C346 262 372 224 440 218C508 224 534 262 528 340Z" fill="light-dark(#fff,#dcd8ec)"/><path d="M478 222C518 232 536 268 528 340H490C500 286 496 250 478 222Z" fill="light-dark(#e3dfe6,#b9b3cf)"/>
+<path d="M410 222L440 268L470 222L454 214H426Z" fill="#2a74a6"/><path d="M410 222l30 46-14 14-28-54zM470 222l-30 46 14 14 28-54z" fill="light-dark(#efecf2,#c9c4e0)"/>
+<path d="M392 176C384 112 410 86 440 86S496 112 488 176Q492 214 470 216H410Q388 214 392 176Z" fill="#241a22"/>
+<path d="M425 194h30v28q-15 14-30 0z" fill="#d9a07c"/><ellipse cx="440" cy="162" rx="32" ry="37" fill="#f0bd98"/><path d="M457 131q17 14 15 36q-4 26-27 32q19-30 12-68z" fill="#dba27c"/><path d="M406 156Q408 112 440 112T474 156Q462 128 430 130Q412 134 406 156Z" fill="#241a22"/>
+<circle cx="428" cy="164" r="3.4" fill="#2a1a14"/><circle cx="453" cy="164" r="3.4" fill="#2a1a14"/><g fill="none" stroke="#2a4b66" stroke-width="3"><circle cx="428" cy="164" r="11"/><circle cx="453" cy="164" r="11"/></g><path d="M429 183q12 10 23 0" fill="none" stroke="#8a3b2e" stroke-width="3.500" stroke-linecap="round"/>
+<path d="M486 268h26v18h-26z" fill="#cf5a3c"/><path d="M490 277h18" stroke="#fff" stroke-width="3"/>
+<path d="M-600 312H1500V400H-600z" fill="light-dark(#1f5f8b,#24425f)"/><path d="M-600 312H1500v14H-600z" fill="light-dark(#d9f1f6,#5c7f9c)"/><path d="M-600 380H1500v20H-600z" fill="light-dark(#174a6e,#1b3249)"/>
+<path d="M366 318C360 288 384 282 404 292L476 292C496 282 520 288 514 318Q440 328 366 318Z" fill="light-dark(#fff,#dcd8ec)"/><path d="M420 294h40q9 9 0 17h-40q-10-8 0-17z" fill="#f0bd98"/>
+<path d="M236 226h86v92h-86z" fill="light-dark(#e8c79a,#b8987a)"/><path d="M302 226h20v92h-20z" fill="light-dark(#cda673,#957658)"/><path d="M236 226l8 9 9-9 8 9 9-9 8 9 9-9 8 9 9-9 9 9 9-9v-8h-86z" fill="light-dark(#e8c79a,#b8987a)"/><path d="M250 254h42v34h-42z" fill="#fff"/><path d="M257 263h28M257 271h28M257 279h18" stroke="#7c94a6" stroke-width="3.500"/>
+<path d="M556 282h38v36h-38z" fill="#e2a72e"/><path d="M552 272h46v13h-46z" fill="#fff"/><path d="M556 294h38v14h-38z" fill="#fff"/>
+<g class="waves" fill="none" stroke="light-dark(#0d2438,#fff)" stroke-width="6" stroke-linecap="round"><path d="M506 156q12 14 0 28M522 144q20 26 0 52"/></g>
+</svg>
+<div id="title"><h1></h1><p></p></div>
+</header>
+<nav id="nav" aria-label="Lesson steps"></nav>
+<style>
+main{max-width:860px;margin:auto;padding:clamp(24px,4vw,44px) max(16px,4vw) 70px;display:grid;gap:20px}
+.line{font:600 clamp(23px,4vw,30px)/1.25 Gabarito,Figtree,sans-serif;max-width:none}
+.item{padding:18px 0;border-top:2px solid var(--line);display:grid;gap:12px}
+.pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.pick button{padding:6px 2px;font-size:20px;min-height:56px}
+[aria-pressed=true],[aria-pressed=true]:hover{background:var(--ink);color:var(--bg)}
+.ends{display:flex;justify-content:space-between;font-size:15px;margin-top:6px}
+#q{display:grid;gap:14px}@media(max-width:640px){#title p{display:none}}
+.sit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}.sit button{text-align:left;padding:14px 16px}.sit b,.sit span{display:block}.sit b{font:700 21px Gabarito,Figtree,sans-serif}.sit span{font-weight:400;font-size:15px}
+.turn{background:var(--wash);border-radius:18px;padding:18px;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.turn>div:nth-child(2){flex:1 1 190px}.num{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:700 38px Gabarito,sans-serif;background:conic-gradient(var(--pop) var(--p,100%),var(--line) 0);position:relative;isolation:isolate}
+.num::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--bg);z-index:-1}
+.note{background:var(--wash);border-radius:14px;padding:14px 16px}ul{margin:0;padding-left:20px}li{margin:5px 0}
+.chat{display:grid;gap:8px}.chat p{padding:10px 14px;border-radius:14px;background:var(--wash);justify-self:start;max-width:85%}.chat .me{justify-self:end;background:var(--ink);color:var(--bg)}
+.opts{display:grid;gap:8px}.opts button{text-align:left}.opts .yes{background:light-dark(#d8efdc,#1f4a38);opacity:1}.opts .no{text-decoration:line-through}
+input[type=text]{width:min(100%,300px);min-height:50px;padding:8px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);font-size:20px}
+.foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:2px solid var(--line);padding-top:20px}
+</style>
+<main><div id="stage" style="display:grid;gap:20px" tabindex="-1"></div>
+<div class="foot"><button id="back">Back</button><button id="next" class="go">Next</button></div>
+<p id="v-note" class="soft" hidden>No voice found here, so the words are shown instead.</p></main>
+<script>
+{
+const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)],wait=ms=>new Promise(r=>setTimeout(r,ms));
+let f='<path d="M-600 280H1500v18H-600zM-600 350H1500v18H-600z" fill="var(--wood2)"/>';
+for(let x=-600;x<1500;x+=46)f+=`<path d="M${x} 256q20-9 40 0V400h-40z" fill="var(--wood)"/><path d="M${x} 256q5-3 9-4V400h-9z" fill="var(--wood3)"/><path d="M${x+34} 254l6 2V400h-6z" fill="var(--wood2)"/>`;
+$('#fence').innerHTML=f;
+
+/* ---------- lesson content ---------- */
+const NAMES=['Start','Warm up','Quick replies','Role-play','Surprise','Details','One fix','Finish'];
+const FENCE=(()=>{
+const CHATS=[
+ {name:'The missing cat',warm:[
+  ['Not bad, thanks. How about you?','Put the weight on <b>you</b>: "How about <b>YOU</b>?" That turns the question back to Robin.'],
+  ["Yeah, it's boiling today, isn't it?","Let your voice <b>fall</b> on \"isn't it\". You're agreeing, not really asking."],
+  ["No, I haven't, sorry. I'll keep an eye out.","For the <b>v</b> in \"haven't\", rest your top teeth on your lower lip. \"Keep an eye out\" means \"watch for it\"."]],
+ lines:[
+  ['Hey, how ya going?','Good, thanks. How about you?','good · you?'],
+  ["Yeah, not bad. Bit warm today, isn't it?","Yeah, it's boiling. I've had the blinds down all day.",'boiling · blinds'],
+  ['Yeah, tell me about it. Got much on for the weekend?','Not much, just a quiet lunch at home. What about you?','quiet lunch · you?'],
+  ["Nice. I'm having a few mates over for a barbie. Oh, you haven't seen a grey cat around, have you?","No, I haven't, sorry. I'll keep an eye out.",'no · eye out'],
+  ["Legend, thanks. Anyway, I'd better get back to it. See ya!",'No worries. See you later!','no worries']],
+ words:[['Tell me about it','I agree completely'],['Mates','friends'],['Barbie','barbecue'],['Legend','a warm "thank you"'],["I'd better get back to it",'a polite way to finish the chat']]},
+ {name:'Home from the shops',warm:[
+  ['Just grabbed a few things for dinner.','You can drop "I" in a casual chat. Join the sounds: "grabbed‿a few". Finish <b>grabbed</b> as one beat, not "grab-du".'],
+  ["Not yet, but I've heard it's good.",'For the <b>f</b>-family sound in "I\'ve", let the air buzz between your teeth and lip. The strong words are <b>yet</b> and <b>good</b>.'],
+  ["Good to know. I'll have to try it sometime.",'"Have to" sounds like "hafta" in normal speech. This is a friendly plan, not a promise.']],
+ lines:[
+  ['Oh, hey! Been to the shops?','Yeah, just grabbed a few things for dinner.','grabbed · dinner'],
+  ['Nice. What are you making?','Just a simple stir-fry. Do you cook much?','stir-fry · you cook?'],
+  ['Not as much as I should! Mostly toast. Hey, have you tried that new cafe on the corner?',"Not yet, but I've heard it's good. Is it worth a visit?",'not yet · worth it?'],
+  ["Yeah, the coffee's great. Bit pricey, though.","Good to know. I'll have to try it sometime.",'good to know · sometime'],
+  ["You should! Righto, I'll let you get that shopping inside.",'Thanks. Have a good night!','good night']],
+ words:[['Been to the shops?','Have you been to the shops?'],['Pricey','a little expensive'],['Righto','okay'],["I'll let you...",'a kind way to finish the chat']]},
+ {name:'The parcel',warm:[
+  ['Thank you so much! I was wondering where it was.','For <b>th</b> in "thank", put your tongue lightly between your teeth. "Thank" and "sank" are different words.'],
+  ['Thanks for bringing it in. I really appreciate it.','Curl your tongue back without touching anything for the <b>r</b> in "bringing" and "really".'],
+  ['No, not at all. When do you leave?','Join the words: "not‿at‿all". It means "I don\'t mind".']],
+ lines:[
+  ["Hey, glad I caught you. A parcel came for you today, so I've got it inside.",'Oh, thank you so much! I was wondering where it was.','thank you · wondering'],
+  ['No dramas. They just left it out in the rain!','Oh no. Thanks for bringing it in. I really appreciate it.','bringing it in · appreciate'],
+  ["Any time. By the way, we're away next week. Could you keep an eye on the place?",'Of course. Do you need me to water the plants?','of course · plants?'],
+  ["Oh, that'd be amazing, if you don't mind.",'No, not at all. When do you leave?','not at all · when?'],
+  ["Monday morning. I'll drop a key over on Sunday. Thanks heaps!",'No worries. Have a great trip!','great trip']],
+ words:[['Glad I caught you',"I'm happy I saw you before you left"],['No dramas','no problem'],['The place','our home'],['Thanks heaps','thanks a lot']]}];
+const QUICK=[
+ ['Hey, how ya going?',['Good, thanks. How about you?',"Not bad. Bit tired, but it's nearly the weekend."],'"How ya going?" means "How are you?" A short answer is normal.'],
+ ["Bit warm today, isn't it?",["Yeah, it's boiling. I might go for a swim later.","It is! I'm hiding inside with the fan on."],'Agree first, then add one small detail.'],
+ ['Got much on for the weekend?',['Not much, just a quiet lunch at home. How about you?',"Yeah, we're heading down to the beach on Saturday."],'"Got much on?" means "Do you have many plans?"'],
+ ['So how long have you been living here?',['About two years now. I really like it.',"Since March. I'm still finding my way around."],'Use <b>since</b> with a starting point. With a length of time, say "for two years" or just "about two years".'],
+ ["The dog's not bothering you, is he?",['No, not at all. I hardly hear him.',"No, he's fine. What's his name?"],'<b>No</b> here means "he isn\'t bothering me".'],
+ ['Been busy?',['Yeah, flat out. Work has been crazy.','Not too bad, actually. How about you?'],'"Been busy?" is short for "Have you been busy?" "Flat out" means very busy.'],
+ ['How was your weekend?',['Really nice, thanks. We had some friends over.','Pretty quiet. I just caught up on some sleep.'],'Use the past tense: "We <b>had</b>", "I <b>caught up</b>".'],
+ ['What do you do for work?',['I work in an office in the city. How about you?',"I'm between jobs at the moment, so I'm studying."],'"I work <b>in</b>..." gives the place. "I\'m <b>a</b> nurse" gives the job, and it needs "a".'],
+ ['Did you hear that storm last night?',['Yeah, it was so loud! It woke me up.','No, I slept right through it.'],'"Slept through it" means it didn\'t wake you.'],
+ ['Your garden looks great!',['Thanks! It\'s been a lot of work.',"Oh, thank you. The roses are doing well this year."],'Accept a compliment with "Thanks". Saying "No, no, it\'s bad" can sound awkward in English.'],
+ ['Have you got any pets?',["No, but I'd love a dog one day.",'Yeah, we\'ve got a cat. She sleeps all day.'],'"Have you got...?" means the same as "Do you have...?"'],
+ ['Do you follow the footy?',["Not really. I don't understand the rules yet!",'A little bit. Who do you go for?'],'In Melbourne, "footy" is Australian rules football. "Go for" means support.'],
+ ["Where are you from, if you don't mind me asking?",["I'm from Korea. I grew up near Busan.","Not at all. I'm from Seoul. Have you ever been?"],'"If you don\'t mind me asking" makes a personal question polite.'],
+ ['Have you tried the bakery down the road?',["Not yet. What's good there?",'Yeah, their pies are amazing.'],'Asking "What\'s good there?" gives the other person something easy to talk about.'],
+ ['Is it bin night tonight?',["I think so. It's recycling this week, isn't it?","I'm not sure, sorry. I'll have to check."],'"I think so" is a useful answer when you\'re not certain.'],
+ ['How are you finding the new place?',["We love it. It's much quieter than our old one.","It's good, thanks. We're still unpacking boxes."],'"How are you finding...?" means "What do you think of it so far?"'],
+ ['What are you up to today?',["Not a lot. I'm just doing some cleaning.","I'm meeting a friend for lunch in a bit."],'"What are you up to?" means "What are you doing?" "In a bit" means soon.'],
+ ['How are the kids?',["They're good, thanks. Growing up too fast!","Oh, I don't have kids, but my nephew's doing well."],"If a question doesn't fit you, just say so and add something else."],
+ ["You're up early!",["Yeah, I couldn't sleep, so I went for a walk.",'I know! I want to get things done before it gets hot.'],"It isn't a question, but Robin still expects an answer. A reason works well."],
+ ['Did you do anything nice for your birthday?',['Yeah, we went out for dinner. It was lovely.','Nothing big, just cake at home with the family.'],'"Nothing big, just..." is a natural way to describe something simple.'],
+ ['Traffic was a nightmare this morning, hey?',['Tell me about it! It took me an hour.','Was it? I worked from home today.'],'"Hey?" at the end works like "wasn\'t it?" "Was it?" shows interest.'],
+ ['Do you want some lemons? We\'ve got way too many.',["Oh, yes please! That's so kind of you.","Thanks, but we've still got plenty from last time."],'"Yes please" to accept. "Thanks, but..." to say no kindly.'],
+ ['Are you going away for the holidays?',["No, we're staying put this year. Are you?","Yeah, we're off to Sydney for a few days."],'"Staying put" means staying at home. "Off to" means going to.'],
+ ['Is my car in your way there?',["No, you're right. I can get past.",'Just a little bit, actually. Could you move it forward?'],'In Australia, "You\'re right" can mean "It\'s fine, don\'t worry".'],
+ ["We haven't had rain for ages, have we?",["No, we haven't. The garden really needs it.","No, it's so dry. I've been watering every day."],'You agree with a negative sentence by saying <b>no</b>.']];
+const SURP=[
+ ["Sorry, my music was a bit loud last night, wasn't it?",["No, it was fine. I didn't really hear it.",'It was a little bit loud, actually, but no worries.'],'"Actually" and "a little bit" make a complaint sound gentle.'],
+ ["Hey, we're having a few people over on Saturday. Wanna come?",["I'd love to, thanks! What can I bring?","Thanks for asking. I'm busy Saturday, but maybe next time?"],'Asking "What can I bring?" is a friendly thing to say in Australia.'],
+ ["Would you mind bringing our bins in while we're away?",['No, not at all. When do you leave?','Sure, no problem. Which day do they go out?'],'"Would you mind...?" asks if it would bother you, so "No, not at all" means you <b>will</b> help.'],
+ ["I think your sprinkler's been on all night.",["Oh no, really? Thanks for telling me. I'll turn it off.","Has it? I completely forgot. Thank you!"],'Thank the person first, then say what you\'ll do.'],
+ ['Our tree dropped a branch on your side. Really sorry about that.',["That's okay. Nobody was hurt. Can you help me move it?","No worries, these things happen."],'"These things happen" tells someone you\'re not angry.'],
+ ['You couldn\'t lend me a ladder, could you?',["Yeah, sure. I'll just go and get it.","Sorry, I haven't got one. Maybe try number twelve?"],'"You couldn\'t..., could you?" is a very polite request, not a criticism.'],
+ ["Did you hear the news? We're moving out next month.",["Oh no, really? I'll miss having you next door!","Wow, that's big news. Where are you moving to?"],'React first ("Oh no", "Wow"), then ask a question.'],
+ ["I've just locked myself out. I feel so silly.",['Oh no! Do you want to wait at my place?',"Don't worry, I've done that too. Can I call someone for you?"],'"I\'ve done that too" helps someone feel less embarrassed.'],
+ ["Sorry, I've forgotten your name. How embarrassing!",["That's okay! It's Minji. And you're Robin, right?","No worries, I'm terrible with names too."],'Use your own name in the first reply. "Terrible with names" means you forget them easily.'],
+ ['Hey, is that your car with its lights on?',["Oh, yes, it is! Thanks for letting me know.","No, mine's the white one. I think it's from number eight."],'"Thanks for letting me know" works in hundreds of situations.']];
+const YESNO=[
+ ["You haven't seen a grey cat around, have you?","You haven't seen the cat.",["No, I haven't.","Yes, I haven't."],"You haven't seen it, so the answer is <b>no</b>."],
+ ["So you're not working tomorrow?","You're not working tomorrow.",["No, I'm not.","Yes, I'm not."],"You aren't working, so start with <b>no</b>, even though Robin is correct."],
+ ["Don't you drink coffee?",'You do drink coffee.',['Yes, I do.','No, I do.'],'You do drink it, so the answer is <b>yes</b>. The "don\'t" in the question changes nothing.'],
+ ['Would you mind moving your car?',"You're happy to move your car.",['No, not at all.','Yes, I would.'],'"Mind" means "be bothered by". It doesn\'t bother you, so say <b>no</b>.'],
+ ["You don't eat meat, do you?","You don't eat meat.",["No, I don't.","Yes, I don't."],"The fact is negative, so <b>no</b> and <b>don't</b> go together."],
+ ["Haven't you been to Sydney?",'You have been to Sydney.',['Yes, I have.','No, I have.'],"You have been there, so it's <b>yes</b>."],
+ ["Didn't you hear the storm last night?","You didn't hear the storm.",["No, I didn't.","Yes, I didn't."],'<b>No</b> matches <b>didn\'t</b>. The two parts of the answer always agree.'],
+ ["You don't want a coffee?",'You do want a coffee.',['Yes, I do, thanks.','No, I do, thanks.'],'If you say "no" here, you won\'t get a coffee!'],
+ ['Do you mind if my friend parks here?',"It's fine with you.",['No, go ahead.','Yes, go ahead.'],'You don\'t mind, so say <b>no</b>. "Go ahead" gives permission.'],
+ ["You can't come on Saturday?","You can't come on Saturday.",["No, I can't, sorry.","Yes, I can't, sorry."],"You can't come, so the answer is <b>no</b>."],
+ ["The bins haven't been collected, have they?","The bins haven't been collected.",["No, they haven't.","Yes, they haven't."],'You agree with Robin, but the fact is negative, so you agree with <b>no</b>.'],
+ ["Aren't you new to the street?",'You are new to the street.',['Yes, I am.','No, I am.'],'You are new, so the answer is <b>yes</b>.']];
+const GRAM=[
+ ["I've lived here ___ 2023.",'',['since','for','from'],'Use <b>since</b> with a starting point, and <b>for</b> with a length of time.'],
+ ["We've been waiting ___ twenty minutes.",'',['for','since'],'Twenty minutes is a length of time, so use <b>for</b>.'],
+ ['Could you give me ___ advice?','',['some','an','many'],"<b>Advice</b> can't be counted, so it never takes \"an\" or an -s."],
+ ["There's ___ new cafe on the corner.",'',['a','the'],"You're telling someone about it for the first time, so use <b>a</b>."],
+ ["___ sun's really strong today.",'',['The','A'],"There's only one sun, so we both know which one. Use <b>the</b>."],
+ ["I'm looking forward to ___ you.",'',['seeing','see'],'After "looking forward <b>to</b>", use the <b>-ing</b> form.'],
+ ['See you ___ Saturday.','',['on','in','at'],'Use <b>on</b> with days, <b>in</b> with months and <b>at</b> with clock times.'],
+ ['I used to ___ in Seoul.','',['live','living'],'"Used to" + the basic verb describes something that was true before.'],
+ ["It's much ___ than yesterday.",'',['hotter','more hot'],'Short adjectives take <b>-er</b>: hotter, colder, nicer.'],
+ ['We ___ to the beach last weekend.','',['went','have gone'],'"Last weekend" is a finished time, so use the simple past.'],
+ ["I haven't finished ___.",'',['yet','already'],'Use <b>yet</b> in negative sentences and questions.'],
+ ['Can I get your ___ number?','',['mobile','hand phone'],'"Hand phone" is Konglish. In Australia, say <b>mobile</b>.'],
+ ["I'll ___ you up from the station.",'',['pick','take'],'<b>Pick up</b> means collect someone, usually by car.'],
+ ['Robin ___ me about the party.','',['told','said'],'<b>Tell</b> needs a person: "told me". <b>Say</b> doesn\'t: "said hello".'],
+ ["I'm so ___. There's nothing to do.",'',['bored','boring'],'<b>Bored</b> is how you feel. <b>Boring</b> describes the thing that causes it.'],
+ ['Could you ___ me a favour?','',['do','make'],'It\'s always "do someone a favour".'],
+ ["Let's discuss ___ tomorrow.",'',['it','about it'],'<b>Discuss</b> already means "talk about", so don\'t add "about".'],
+ ["I'm going ___ now.",'',['home','to home'],'<b>Home</b> doesn\'t need "to" here: go home, get home, come home.']];
+const SPELL=[
+ ['neighbour','Robin is my next-door ___.','Remember <b>eigh</b>, as in "eight", then <b>bour</b>.',{neighbor:"That's the American spelling. In Australia we write <b>neighbour</b>."}],
+ ['weather','The ___ has been so hot this week.','<b>Weather</b> is sun and rain. "Whether" means "if".'],
+ ['quiet','We had a ___ lunch at home.','<b>Quiet</b> (qui-et) means not loud. "Quite" means "fairly".'],
+ ['barbecue',"They're having a ___ on Saturday.",'It ends in <b>cue</b>, although you\'ll often see "barbeque" and "BBQ" on signs.',{barbeque:'People do write it this way. The usual dictionary spelling is <b>barbecue</b>.'}],
+ ['definitely',"I'll ___ keep an eye out for the cat.",'Find the word <b>finite</b> inside: de-<b>finite</b>-ly. There is no "a".'],
+ ['favourite',"That's my ___ cafe.",'It has <b>our</b> in the middle, like "colour".',{favorite:"That's the American spelling. In Australia we write <b>favourite</b>."}],
+ ['colour','What ___ is your cat?','It ends in <b>our</b>.',{color:"That's the American spelling. In Australia we write <b>colour</b>."}],
+ ['receipt','Do you still have the ___?','The <b>p</b> is silent. After c, write <b>ei</b>.'],
+ ['Wednesday','Bin night is ___.','The first <b>d</b> is silent. Think "Wed-nes-day".'],
+ ['appointment','I have a doctor\'s ___ at three.','Double <b>p</b>, then the word <b>point</b>.'],
+ ['tomorrow','See you ___!','One <b>m</b>, two <b>r</b>s.'],
+ ['beautiful','What a ___ garden!','It starts <b>beau</b> and ends with one <b>l</b>.'],
+ ['vegetables','I grow my own ___.','There is an <b>e</b> after the g that you hardly hear: veg-<b>e</b>-ta-bles.'],
+ ['separate','We have ___ bins for recycling.','There is "<b>a rat</b>" in the middle: sep-<b>a-rat</b>-e.'],
+ ['necessary',"That's really not ___.",'One <b>c</b>, two <b>s</b>\'s.'],
+ ['restaurant',"There's a good Korean ___ nearby.",'The middle is <b>au</b>: rest-<b>au</b>-rant.'],
+ ['convenient','The station is so ___.','It ends in <b>-ient</b>, with an i before the e.'],
+ ['believe',"I can't ___ how hot it is.",'There is a "<b>lie</b>" in the middle: be-<b>lie</b>-ve.'],
+ ['address',"What's your new ___?",'Double <b>d</b> and double <b>s</b>.'],
+ ['friend',"She's a good ___ of mine.",'<b>i</b> before <b>e</b>. It finishes with "end".'],
+ ['delicious','Those lemons were ___.','The "sh" sound is spelt <b>ci</b>.'],
+ ['recommend','Can you ___ a good dentist?','One <b>c</b>, two <b>m</b>s.'],
+ ['their','They left ___ gate open.','<b>Their</b> shows who owns it. "There" is a place, and "they\'re" is "they are".'],
+ ['February','We moved here in ___.','There is an <b>r</b> after the b that many people don\'t say: Feb-<b>r</b>u-ary.'],
+ ['embarrassed','I was so ___ when I forgot his name.','Double <b>r</b> and double <b>s</b>.']];
+const RESCUE=['Sorry, what was that?','Sorry, could you say that again?','How do I put this...','What I mean is...'];
+const MISSIONS=['Say "How ya going?" to someone and add one detail','Ask someone in a shop or cafe how their day is going','Talk to a neighbour about the weather'];
+return {CHATS,QUICK,SURP,YESNO,GRAM,SPELL,RESCUE,MISSIONS,DETAILS:[],key:'fence1',title:'Over the fence',sub:'Small talk with Robin, your neighbour.',card:'Small talk with a neighbour',voice:'rounded',order:[0,1,2,3,4,6,7],
+feel:'How do you feel about chatting to a neighbour in English?',after:'How do you feel about that chat now?',hello:['Hear Robin say hello','Hey, how ya going?'],copy:'Robin',quick:'Robin says something.',says:'Robin says...',uses:'Words Robin uses',talking:'Robin is talking...',spoke:'(Robin spoke)',odd:'Robin says something unexpected'}})();
+const PHONE={
+CHATS:[
+ {name:"The doctor's clinic",warm:[
+  ["Hi, I'd like to make an appointment, please.",'"I\'d like to" is softer than "I want to". Stress the middle of the long word: a-<b>POINT</b>-ment.'],
+  ['Quarter past ten tomorrow. Yes, that suits me.','Repeating the time back is the best phone habit there is. If you heard it wrong, they\'ll tell you.'],
+  ["It's oh four nine one, five seven oh, one five six.",'Say numbers in small groups and pause between them. In Australia, zero is usually "oh".']],
+ lines:[
+  ['Good morning, Station Street Clinic. Can you hold for a moment, please?','Sure, no problem.','sure'],
+  ['Thanks for waiting. How can I help?',"Hi, I'd like to make an appointment with a doctor, please.","I'd like to · appointment"],
+  ['Okay. And have you been here before?',"No, I'm a new patient.",'new patient'],
+  ['No worries. When would you like to come in?','As soon as possible, please. Tomorrow morning, if you can.','as soon as possible · tomorrow'],
+  ["I've got quarter past ten tomorrow with Doctor Pham. Does that suit?",'Quarter past ten tomorrow. Yes, that suits me.','say the time back · suits'],
+  ['Lovely. And can I get your mobile number?',"Sure. It's oh four nine one, five seven oh, one five six.",'your number, in groups'],
+  ["All booked. We'll see you then!",'Great, thanks for your help. Bye!','thanks · bye']],
+ words:[['Can you hold?','please wait on the line'],['Does that suit?','is that time okay for you?'],['All booked','your booking is finished'],['Triple Zero (000)',"the number to call in an emergency, instead of booking a visit"]]},
+ {name:'A table for four',warm:[
+  ["I'd like to book a table for Saturday night.",'For the <b>b</b> in "book" and "table", close both lips. For <b>f</b> in "for", don\'t.'],
+  ['Half past eight is fine, thanks.','In "half past", the <b>l</b> is silent: "haaf". Start <b>fine</b> with teeth on lip so it doesn\'t sound like "pine".'],
+  ["It's Kim. K for Kilo, I, M.",'"K for Kilo" makes a letter clear. Any common word works: "K for kangaroo".']],
+ lines:[
+  ['Hello, Lemon Tree Cafe, this is Sam.',"Hi, I'd like to book a table for Saturday night, please.",'book a table · Saturday'],
+  ['Sure. How many people, and what time?',"Four, please. Around seven o'clock, if possible.",'four · around seven'],
+  ["Sorry, we're full then. I could do six, or half past eight.",'Half past eight is fine, thanks.','half past eight'],
+  ["No worries. What name's that under?","It's Kim. K for Kilo, I, M.",'spell your name'],
+  ['Got it. Any allergies, or anything else I should know?',"One of us doesn't eat seafood. Is that okay?",'one of us · okay?'],
+  ["Yep, I'll make a note of that. See you Saturday!",'Perfect. See you then. Bye!','see you then']],
+ words:[['I could do six','six is available'],['What name\'s that under?','what name is the booking in?'],["I'll make a note",'I\'ll write it down']]},
+ {name:'The plumber',warm:[
+  ["I'm calling about a leaking tap.",'"I\'m calling about..." starts almost any call. Keep the long sound in <b>leak</b>, so it isn\'t "lick".'],
+  ['Could you call me before you come?','Let your voice rise a little at the end. "Could you" sounds like "cudja" in fast speech.'],
+  ['Seventeen. One, seven.','Stress the end of seven<b>TEEN</b>, but the start of <b>SEV</b>enty. Adding the digits removes any doubt.']],
+ lines:[
+  ['Hello, Mick speaking.',"Hi Mick. I'm calling about a leaking tap in my kitchen.","calling about · leaking tap"],
+  ['Righto. How bad is it?',"It's been dripping for two days, and it's getting worse.",'two days · worse'],
+  ['Okay. I could pop round Thursday, sometime between eight and twelve.','Thursday morning works. Could you call me before you come?','works · call me before'],
+  ["Yep, can do. What's the address?","It's seventeen Vere Street. That's V for Victor, E, R, E.",'your address · spell it'],
+  ["Sorry, you're breaking up. Was that seventeen or seventy?",'Seventeen. One, seven.','say it again · digits'],
+  ['Got it. Anything else?','Yes, how much do you charge just to come out?','how much · come out'],
+  ["Eighty dollars, and that comes off the bill if I fix it.",'Great, thanks. See you Thursday.','see you Thursday']],
+ words:[['Pop round','make a short visit'],['Can do','yes, I can do that'],["You're breaking up","the line is bad and I can't hear every word"],['Comes off the bill',"you don't pay it twice"]]}],
+QUICK:[
+ ["Hello, who's calling, please?",["It's Minji Kim.","Hi, this is Minji Kim. I'm calling about my appointment."],'On the phone, say <b>"It\'s..."</b> or <b>"This is..."</b>, not "I am Minji".'],
+ ['How can I help you today?',["Hi, I'd like to make a booking, please.","I've got a question about my bill."],'Give the reason in one short sentence. Details can wait.'],
+ ['Can I put you on hold for a minute?',["Sure, that's fine.","Could you call me back instead, please?"],'You\'re allowed to say no. The second reply is polite.'],
+ ["What's the best number to reach you on?",["This one's fine.","My mobile. It's oh four nine one, five seven oh, one five six."],'"This one\'s fine" means "the number I\'m calling from".'],
+ ['Can you spell your surname for me?',["Sure. It's K, I, M.","It's P-A-R-K. P for Peter."],'Go slowly, one letter at a time. Your surname is your family name.'],
+ ['What day suits you best?',['Any day except Monday.','Thursday or Friday would be great.'],'Giving two choices makes booking faster.'],
+ ["We don't have anything until next Thursday. Is that okay?",["That's fine. What times do you have?","Is there a waiting list, in case someone cancels?"],'Asking about a <b>waiting list</b> can get you in sooner.'],
+ ["Sorry, you're breaking up. Can you say that again?",["Sorry. Is that better? I said I'd like to change my booking.","I'll move somewhere quieter. One second."],"It's the line, not your English. Say it again more slowly, in fewer words."],
+ ["Sorry, she's not here right now. Can I take a message?",["Yes, please. Could you ask her to call Minji?","No, that's okay. I'll try again later."],'"Take a message" means write it down and pass it on.'],
+ ['Hello? Are you still there?',["Yes, I'm still here. I'm just checking my calendar.","Yes, sorry. Give me a second."],'Silence is confusing on the phone, so tell them what you\'re doing.'],
+ ['Is now a good time to talk?',["Yes, it's fine. Go ahead.","Not really, sorry. Can you call back after five?"],'You can say no. Offer another time.'],
+ ["And what's it regarding?",["It's about the unit for rent on Station Street.","It's about an invoice I got yesterday."],'"What\'s it regarding?" means "What is your call about?"'],
+ ['Would you prefer morning or afternoon?',["Morning, if possible.","I don't mind. Whatever's easier for you."],'"I don\'t mind" means both are fine. "I don\'t care" sounds rude.'],
+ ['Can I just confirm your date of birth?',["Sure. It's the fifth of March, nineteen eighty-eight.","Can I ask what you need it for?"],"This is normal when you call a clinic. If a stranger calls <b>you</b>, don't give it."],
+ ['Would you like me to text you the details?',["Yes, please. That'd be really helpful.","Could you email them instead?"],'Always say yes to a text or email. Then you can check what you heard.'],
+ ["I think you've got the wrong number.",["Oh, sorry about that. Bye.","Sorry! Is this not the Lemon Tree Cafe?"],'It happens to everyone. A short "sorry" is enough.'],
+ ["There's a forty-dollar cancellation fee. Is that all right?",["When do I have to cancel by?","Yes, that's fine. Thanks for telling me."],'"Cancel <b>by</b> Friday" means Friday or earlier.'],
+ ['Is there anything else I can help you with?',["No, that's everything. Thanks for your help.","Actually, yes. What time do you close?"],'"That\'s everything" is the natural way to finish.'],
+ ["You haven't been here before, have you?",["No, this is my first time.","Actually, I have. I came last year."],'Negative fact, so start with <b>no</b>.'],
+ ['Can I get you to call back after two?',["Sure. Who should I ask for?","No problem. I'll call back this afternoon."],'"Can I get you to...?" is a polite way of saying "Please...".']],
+SURP:[
+ ["Hello, this is your bank. There's a problem with your account. Can I have your password?",["No, sorry. I'll call the bank myself.","I don't give that out over the phone. Goodbye."],'This is a scam. A real bank never asks for your password. Hang up and call the number on your card.'],
+ ["I'm sorry, the doctor's sick today. We need to move your appointment.",["Oh, okay. What's the next available time?","Is there another doctor I could see today?"],'"Next available" is a very useful pair of words for bookings.'],
+ ["You've reached Sam Reid. Please leave a message after the beep.",["Hi Sam, it's Minji Kim. I'm calling about Saturday. Could you call me back, please? Thanks, bye.","Hi Sam, Minji here. No rush, just call me when you're free."],'Voicemail in four parts: your name, the reason, what you want, bye. Plan it before you ring.'],
+ ["Hmm, I can't find your booking. When did you make it?",["I made it online last night. I've got a confirmation email.","On Monday, I think. Could it be under my husband's name?"],'"<b>Under</b> a name" means the booking uses that name.'],
+ ['That comes to three hundred and twenty dollars. Are you happy to go ahead?',["That's more than I expected. Can I think about it?","Can you tell me what that includes, please?"],"You never have to decide on the phone. Both replies give you time."],
+ ["Sorry, this line's terrible. Can I call you back?",["Sure. Do you have my number?","Yes, please. I'll wait for your call."],'"The line" means the phone connection.'],
+ ["Hi, I'm out the front with a parcel, but nobody's answering.",["Sorry! I'm not home. Could you leave it by the door?","Oh, I'm coming down now. Two minutes!"],'"Out the front" means outside the front of your building.'],
+ ["I'm really sorry, but we've double-booked your table.",["Oh no. Is there another time you could offer us?","That's disappointing. It's a birthday. What can you do?"],'"That\'s disappointing" is firm but still polite.'],
+ ["I'll just transfer you to another department.",["Okay, thanks. What's the number, in case we get cut off?","Before you do, could you tell them what I need?"],'"Get cut off" means the call ends by accident.'],
+ ['Hi, I just missed a call from this number. Who is this?',["Hi, it's Minji. I called about the bike you're selling.","Oh, sorry, I think I called the wrong number."],'Say your name first, then the reason.']],
+YESNO:[
+ ["You haven't booked yet, have you?","You haven't booked.",["No, I haven't.","Yes, I haven't."],'The fact is negative, so <b>no</b> goes with <b>haven\'t</b>.'],
+ ["You don't have a referral?",'You do have a referral.',['Yes, I do.','No, I do.'],'You have one, so say <b>yes</b>. On the phone, "No, I do" would confuse them.'],
+ ['Would you mind holding for a minute?',"You're happy to wait.",['No, not at all.','Yes, not at all.'],'"Mind" means "be bothered by". It doesn\'t bother you, so <b>no</b>.'],
+ ["So you can't make it on Friday?","You can't come on Friday.",["No, I can't, sorry.","Yes, I can't, sorry."],'If you start with "yes", they may keep your Friday booking!'],
+ ["Didn't you get our text?","You didn't get it.",["No, I didn't.","Yes, I didn't."],'<b>No</b> and <b>didn\'t</b> always go together.'],
+ ["Isn't this Minji's number?","It is Minji's number.",['Yes, it is.','No, it is.'],'It is the right number, so say <b>yes</b>.'],
+ ['Do you mind if I call you back?',"It's fine with you.",["No, that's fine.","Yes, that's fine."],'You don\'t mind, so <b>no</b>.'],
+ ["You're not allergic to anything?","You're not allergic to anything.",["No, I'm not.","Yes, I'm not."],'This answer matters for your safety. Say the whole thing: "No, I\'m not".'],
+ ["You don't need parking, do you?",'You do need parking.',['Yes, I do, please.','No, I do, please.'],'You need it, so the answer is <b>yes</b>.'],
+ ["Haven't they called you back?","They haven't called you back.",["No, they haven't.","Yes, they haven't."],"They haven't called, so it's <b>no</b>."]],
+GRAM:[
+ ['Hello, ___ is Minji calling.','',['this','here'],'On the phone, introduce yourself with <b>this is</b> or <b>it\'s</b>.'],
+ ["I'm calling ___ my appointment.",'',['about','of'],'<b>Calling about</b> + the topic.'],
+ ["I'd like to ___ an appointment.",'',['make','do'],'You <b>make</b> an appointment, a booking or a complaint.'],
+ ['Could you tell me what time ___?','',['you close','do you close'],'After "Could you tell me", use normal word order, without "do".'],
+ ['Can I ___ my appointment to Friday?','',['change','exchange'],'You <b>change</b> a time. You <b>exchange</b> something you bought.'],
+ ["I'll call you ___ this afternoon.",'',['back','return'],'<b>Call back</b> means return a call.'],
+ ['Is there anything available ___ the morning?','',['in','on','at'],'<b>In</b> the morning, <b>on</b> Monday, <b>at</b> ten.'],
+ ["I'd like a table ___ four.",'',['for','of'],'A table <b>for</b> four people.'],
+ ['Do you know ___ the doctor is free today?','',['if','that'],'Use <b>if</b> when you don\'t know the answer.'],
+ ['My phone number ___ changed.','',['has','have'],'One number, so <b>has</b>.'],
+ ["I've been on hold ___ ten minutes.",'',['for','since'],'Ten minutes is a length of time, so use <b>for</b>.'],
+ ["Sorry, I didn't ___ your name.",'',['catch','listen'],'"I didn\'t <b>catch</b> that" means "I didn\'t hear it clearly". It sounds natural and polite.'],
+ ['Could you speak ___ slowly, please?','',['more','much'],'Long adverbs take <b>more</b>: more slowly, more clearly.'],
+ ["I'm afraid I ___ make it tomorrow.",'',["can't","don't"],'"I can\'t <b>make it</b>" means "I can\'t come".']],
+DETAILS:[
+ ["My mobile's oh four nine one, five seven oh, one five six.",'What is the mobile number?',['0491570156'],'0491 570 156','Australian mobiles start with 04 and have ten digits.'],
+ ['You can call us on oh three, five five five oh, one two double four.','What is the phone number?',['0355501244'],'03 5550 1244','"Double four" means 44.'],
+ ["It's one eight hundred, one six oh, four oh one.",'What is the phone number?',['1800160401'],'1800 160 401','"One eight hundred" is written 1800.'],
+ ['Your reference number is B for Bravo, seven, double two, K for Kilo.','What is the reference number?',['b722k'],'B722K','"B for Bravo" means just the letter B.'],
+ ['Your booking code is M for Mike, nine, one, four, V for Victor.','What is the booking code?',['m914v'],'M914V','"For" here connects a letter and a word. It isn\'t the number 4.'],
+ ["My surname's Reid. That's R, E, I, D.",'What is the surname?',['reid'],'Reid','It sounds the same as "Reed" and "Read", so the spelling matters.'],
+ ["You'll be seeing Doctor Pham. That's P, H, A, M.","What is the doctor's surname?",['pham','drpham','doctorpham'],'Pham','You can always ask: "Could you spell that for me, please?"'],
+ ["We're in Vere Street. That's V for Victor, E, R, E.",'What is the street name?',['vere','verestreet','verest'],'Vere Street','<b>V</b> and <b>B</b> are easy to mix up on the phone. That\'s why people say "V for Victor".'],
+ ['I can fit you in at quarter to four.','What time is it?',['345','345pm','1545'],'3:45','Quarter <b>to</b> four is before four. Quarter <b>past</b> four is 4:15.'],
+ ['How about half past ten?','What time is it?',['1030','1030am'],'10:30','In Australia, "half ten" is less common, but it means the same thing.'],
+ ["The doctor's running late, so it'll be more like twenty past five.",'What is the new time?',['520','520pm','1720'],'5:20','"More like" means "about". "Running late" means behind schedule.'],
+ ['Your appointment is on Tuesday the thirteenth.','What date is it?',['13','tuesday13','tue13','13tuesday'],'Tuesday the 13th','thir<b>TEEN</b>th is stressed at the end. <b>THIR</b>tieth is stressed at the start.'],
+ ['Your delivery is coming on the thirtieth of June.','What date is it?',['30','30june','june30','30jun','jun30','306','3006','30ofjune'],'30 June','In Australia the day comes first: 30/6.'],
+ ["That'll be fifteen dollars, thanks.",'How much is it?',['15','1500','15dollars','fifteen','fifteendollars'],'$15','Not sure? Ask "One five, or five zero?"'],
+ ['The total comes to a hundred and eighty-six fifty.','How much is it?',['18650','18650dollars'],'$186.50','"Eighty-six fifty" is 86 dollars and 50 cents. People leave out "dollars" and "cents".'],
+ ["We're at seventeen Station Street.",'What is the street number?',['17','17stationstreet','17stationst','seventeen'],'17','seven<b>TEEN</b> is stressed at the end. <b>SEV</b>enty is stressed at the start.'],
+ ["Come up to level four. We're in suite four oh nine.",'What is the suite number?',['409','suite409'],'409','You heard two numbers. The question tells you which one to keep.'],
+ ["So that's a table for eight, at seven.",'How many people?',['8','eight','8people','eightpeople'],'8','A table <b>for</b> eight people, <b>at</b> seven o\'clock.']],
+SPELL:[
+ ['appointment',"I'd like to make an ___.",'Double <b>p</b>, then the word <b>point</b>.'],
+ ['available','Is Doctor Pham ___ on Friday?','a-<b>vail</b>-able. There is one <b>l</b> in the middle.'],
+ ['cancel','I need to ___ my booking.','One <b>l</b> at the end. In Australia it doubles in "cancelled".'],
+ ['confirm','Please ___ by text message.','<b>con</b> + <b>firm</b>.'],
+ ['receptionist','The ___ was really helpful.','After the c, write <b>e-p-t</b>: re-<b>cept</b>-ion-ist.'],
+ ['message','Can I leave a ___?','Double <b>s</b>, and it ends in <b>age</b>.'],
+ ['voicemail','She left me a ___.','Two words joined: <b>voice</b> + <b>mail</b>. "Male" means a man.',{voicemale:'"Male" means a man. Letters and messages are <b>mail</b>.'}],
+ ['surname','My ___ is Kim.','It starts with <b>sur</b>, not "sir".'],
+ ['schedule',"The doctor's behind ___ today.",'It starts <b>sch</b>. You\'ll hear both "shed-yool" and "sked-yool".'],
+ ['deposit','You need to pay a ___ to book.','One <b>s</b>, and it ends in <b>-it</b>.'],
+ ['urgent',"It's not ___, so next week is fine.",'It ends in <b>-ent</b>.'],
+ ['emergency','In an ___, call Triple Zero.','One <b>m</b>, and it ends in <b>-ency</b>.'],
+ ['plumber','The ___ is coming on Thursday.','The <b>b</b> is silent.'],
+ ['referral','You need a ___ to see a specialist.','Double <b>r</b> in the middle: refer + <b>r</b>al.'],
+ ['patient',"I'm a new ___ at the clinic.",'It ends in <b>-ent</b>. "Patience" means waiting calmly.'],
+ ['Thursday','Are you free on ___?','<b>Thur</b>, then <b>sday</b>. Don\'t mix it up with Tuesday.'],
+ ['enquiry','I have an ___ about my bill.','It starts <b>enq</b> and ends <b>iry</b>.',{inquiry:'"Inquiry" is also correct. For a simple question, you\'ll often see <b>enquiry</b>.'}],
+ ['business','What are your ___ hours?','Think <b>busi</b> + <b>ness</b>: "busy" with an i.'],
+ ['guarantee','Is there a ___ on the repair?','The <b>u</b> is silent: g<b>u</b>arantee. It ends in double <b>e</b>.'],
+ ['address',"I'll give you my ___.",'Double <b>d</b> and double <b>s</b>.']],
+RESCUE:['Sorry, could you slow down a little?','Could you spell that for me, please?','Was that fifteen or fifty?','Let me just repeat that back.'],
+MISSIONS:['Call a shop and ask what time they close','Book a table or an appointment by phone instead of online','Save the clinic, landlord and plumber numbers, and plan your first sentence for each'],
+key:'phone1',title:'On the phone',sub:'Bookings, wrong numbers and bad lines. No faces to help you.',card:'Clinics, tables and tradies',voice:'airy',order:[0,1,2,3,4,5,6,7],
+feel:'How do you feel about making a phone call in English?',after:'How do you feel about phone calls now?',hello:['Hear someone answer','Hello, how can I help?'],copy:'the speaker',quick:'Someone on the phone says something.',says:'On the phone...',uses:'Phrases you might hear',talking:"They're talking...",spoke:'(They spoke)',odd:'The call takes a surprising turn'};
+const ROUNDS=[['With the script','Read your lines aloud. Get comfortable.'],['With key words','Only a few words to help. Say it your own way.'],['On your own','No words at all. Anything that makes sense is right.']];
+const FEEL=['Very nervous','Relaxed'];
+const DOCTOR={
+CHATS:[
+ {name:'Seeing the doctor',warm:[
+  ["I've had a sore throat for about four days.",'"I\'ve <b>had</b>" shows it started before and hasn\'t stopped. For the <b>th</b> in "throat", put your tongue lightly between your teeth.'],
+  ["It's getting worse.",'For <b>w</b>, make your lips round. "Worse" has one beat. These three words tell the doctor a lot.'],
+  ["Sorry, what's a swab? Is it going to hurt?",'Stress the word you don\'t know: "What\'s a <b>SWAB</b>?" Doctors are used to this question.']],
+ lines:[
+  ['Hi, come in and take a seat. What brings you in today?',"I've had a sore throat for about four days, and it's getting worse.",'sore throat · four days · worse'],
+  ['Right. Any other symptoms?',"I've got a bit of a cough, and I feel really run down.",'cough · run down'],
+  ['Have you had a temperature?',"I felt hot last night, but I didn't check it.",'hot last night · check'],
+  ["And you're not allergic to anything, are you?","No, I'm not. Nothing that I know of.",'no · nothing I know of'],
+  ["Okay, let's have a look. It's quite red. I'd like to do a quick swab.","Sorry, what's a swab? Is it going to hurt?","what's a swab · hurt?"],
+  ["It's like a cotton bud. It's a bit uncomfortable, but it's quick.",'Okay, that\'s fine. What happens after that?','what happens after'],
+  ["We'll call you with the result in a day or two. Come back sooner if you feel worse.","So you'll call in a day or two, and I come back if it gets worse.",'say the plan back']],
+ words:[['What brings you in?','why did you come today?'],['Run down','tired and a bit unwell'],['A temperature','a fever'],["Let's have a look",'I\'m going to check it now']]},
+ {name:'Collecting a prescription',warm:[
+  ['Could you explain how to take it?','In English you <b>take</b> medicine. You don\'t "eat" it.'],
+  ['One in the morning and one at night, with a meal?','Let your voice rise at the end to check. Say "one" with a round <b>w</b> sound: "wun".'],
+  ['Are there any side effects I should know about?','The strong words are <b>side effects</b> and <b>know</b>. This is a very normal question to ask.']],
+ lines:[
+  ['Hi there. Are you dropping off or picking up?',"Dropping off, please. Here's my prescription.",'dropping off · prescription'],
+  ["Thanks. It'll be about ten minutes. Have you taken this before?","No, this is my first time. Could you explain how to take it?",'first time · explain'],
+  ["Sure. It's one tablet twice a day, with food.",'So one in the morning and one at night, with a meal?','say it back'],
+  ["That's right. All the instructions are on the label too.",'Okay. And what should I do if I miss one?','if I miss one'],
+  ["Check the leaflet in the box, and give us a ring if you're not sure.",'Great. Are there any side effects I should know about?','side effects'],
+  ['It can upset your stomach a little. Are you taking anything else?','Just a vitamin tablet. Is it okay to take them together?','vitamin · together?'],
+  ["Let me check that for you before you go.",'Thanks, I really appreciate it.','appreciate']],
+ words:[['Dropping off','giving us your prescription now'],['Picking up','collecting medicine that is ready'],['Upset your stomach','make your stomach feel bad'],['Give us a ring','phone us']]},
+ {name:'Asking the pharmacist',warm:[
+  ["I'm looking for something for hay fever.",'"Something <b>for</b>" + the problem works for anything: a cough, a headache, sunburn. Put teeth on lip for the <b>f</b> and <b>v</b> in "fever".'],
+  ['My eyes are itchy, and I keep sneezing.','"I <b>keep</b> sneezing" means again and again. Use the -ing form after it.'],
+  ["Is there one that doesn't make you drowsy?",'"Drowsy" means sleepy. The <b>s</b> sounds like z: "drow-zee".']],
+ lines:[
+  ['Hi, do you need a hand with anything?',"Yes, please. I'm looking for something for hay fever.",'something for · hay fever'],
+  ['Sure. What sort of symptoms are you getting?','My eyes are itchy, and I keep sneezing.','itchy · sneezing'],
+  ['How long has that been going on?','On and off since September.','on and off · since'],
+  ['And is it for you, or for someone else?',"It's for me. I'm not taking any other medicine.",'for me · other medicine'],
+  ['Okay. Some of these can make you sleepy. Do you drive?',"Yes, every day. Is there one that doesn't make you drowsy?",'every day · drowsy?'],
+  ["There is. I've got this one, and there's a cheaper brand as well.","What's the difference between them?",'difference'],
+  ["They've got the same active ingredient. It's just a different name on the box.","I'll take the cheaper one, then. Thanks for your help.",'cheaper one']],
+ words:[['Need a hand?','do you need help?'],['Going on','happening'],['On and off','sometimes there, sometimes not'],['Active ingredient','the part of the medicine that does the work']]}],
+QUICK:[
+ ['So, what seems to be the problem?',["I've got a really bad headache.","My back's been sore since the weekend."],'Start with <b>"I\'ve got..."</b> or <b>"My ... is sore"</b>. One clear sentence is enough.'],
+ ['How long have you had it?',['About three days.','Since Monday morning.'],'Use a length ("three days") or a starting point ("since Monday").'],
+ ['Where does it hurt?',["Just here, on the left side.","It starts in my neck and goes down my arm."],'You can point and say <b>"just here"</b>. That\'s perfectly good English.'],
+ ['What does the pain feel like?',["It's a sharp pain, like a needle.","It's more of a dull ache, all day long."],'<b>Sharp</b> = like a knife. <b>Dull</b> = heavy and slow. <b>Throbbing</b> = like a heartbeat.'],
+ ['Does anything make it better or worse?',["It's worse when I walk up stairs.","It feels better when I lie down."],"\"It's worse <b>when</b> I...\" and \"It's better <b>when</b> I...\" are two frames to learn by heart."],
+ ['Are you taking any medication at the moment?',["No, nothing at the moment.","Yes. I've got the names written down here."],'A written list or a photo of the boxes is easier than saying medicine names.'],
+ ['Do you have any allergies?',["No, not that I know of.","Yes, I'm allergic to penicillin."],'<b>Allergic to</b> + the thing. Practise saying your own true answer clearly.'],
+ ['Have you had this before?',["No, this is the first time.","Yes, I had something similar last year."],'"Something similar" is useful when it isn\'t exactly the same.'],
+ ['How have you been sleeping?',["Not very well. I keep waking up.","Fine, actually. It only hurts during the day."],'"I <b>keep</b> waking up" means it happens many times.'],
+ ['Would you prefer a male or female doctor?',["I'd prefer a female doctor, if possible.","I don't mind. Whoever's available."],"It's normal to have a preference. You don't need to give a reason."],
+ ['Do you need an interpreter?',["Yes, please. A Korean interpreter would be great.","No, I'm okay, but please speak slowly."],'Asking for an interpreter is always fine, even when your English is good. TIS National is on 131 450.'],
+ ['Have you got your Medicare card with you?',["Yes, here you go.","I don't have one. How much will the visit be?"],'"Here you go" is what you say when you hand something over.'],
+ ["Just pop up on the bed for me, please.",["Sure. Do I need to take my shoes off?","Okay. Which way should I lie?"],'"<b>Pop</b>" is a friendly word for move: pop up, pop in, pop this under your tongue.'],
+ ["Take a deep breath in for me. And out.",["Like this?","Sorry, it hurts a bit when I breathe in."],'"Breath" is the noun. "Breathe" is the verb, with a longer sound.'],
+ ['Do you have any questions?',["Yes. How long until I feel better?","Could you write that down for me, please?"],'Try not to say "no" automatically. One question is always worth asking.'],
+ ["Does that all make sense?",["I think so. Can I just check one thing?","Not quite. Could you explain the last part again?"],'<b>"Not quite"</b> is a polite way to say you didn\'t understand.'],
+ ['Do you want the generic brand? It\'s cheaper.',["Is it exactly the same medicine?","Yes, the cheaper one's fine, thanks."],'<b>Generic</b> means the same medicine without the famous name.'],
+ ['Do you need a medical certificate for work?',["Yes, please. For today and tomorrow.","No, thanks. I'm not working this week."],'A <b>medical certificate</b> shows your boss that you were unwell. People also say "med cert".'],
+ ["You haven't eaten anything this morning, have you?",["No, I haven't. Just water.","Actually, I have. I had some toast. Is that a problem?"],'Before some blood tests you mustn\'t eat. If you did, say so.'],
+ ['How are you feeling today, any better?',["Much better, thanks.","A little, but I'm still coughing at night."],'<b>Still</b> shows that something hasn\'t stopped.']],
+SURP:[
+ ["The doctor's running about forty minutes late, sorry.",["That's okay. Can I go and get a coffee?","I have to be somewhere at eleven. Could I rebook?"],'<b>Rebook</b> means make a new booking.'],
+ ["We're out of that one, I'm afraid. We can get it in by tomorrow.",["Okay. What time should I come back?","I need it today. Is there another pharmacy nearby?"],'"We\'re <b>out of</b> it" means there is none left.'],
+ ['This will be a hundred and ten dollars. Is that all right?',["That's more than I expected. Is there a cheaper option?","Do I get any of that back from Medicare?"],'Asking about price is normal at a pharmacy or clinic.'],
+ ["I'd like to refer you to a specialist.",["Okay. What kind of specialist?","Is it something serious?"],'<b>Refer</b> means send you to another doctor. The letter is called a <b>referral</b>.'],
+ ["I'll just get you to roll up your sleeve.",["Sure. Is this a blood test?","Okay. Which arm?"],'"I\'ll get you to..." is a soft way to say "Please...". You can always ask what it\'s for.'],
+ ["You'll need to fast before this test.",["Does that mean no food at all?","From what time? And can I drink water?"],'Here, <b>fast</b> means don\'t eat. It isn\'t about speed!'],
+ ['I think it\'s probably just a virus, so you won\'t need antibiotics.',["Okay. So what can I do to feel better?","How will I know if it's getting worse?"],'If you hoped for medicine, these questions get you a clear plan.'],
+ ["Sorry, I can't quite read this. What's the name of your doctor?",["It's Doctor Pham, at Station Street Clinic.","I'm not sure. I can show you the letter."],'"I can show you" is a great way out when a word is hard to say.'],
+ ['Is it okay if a student doctor sits in today?',["Yes, that's fine.","I'd rather not today, if that's okay."],'<b>"I\'d rather not"</b> is a polite no, and you can always use it.'],
+ ["The side effects include drowsiness, nausea and dizziness.",["Sorry, what does nausea mean?","So I shouldn't drive after I take it?"],'<b>Nausea</b> = feeling like you might vomit. <b>Dizziness</b> = the room seems to spin.']],
+YESNO:[
+ ["You're not allergic to anything, are you?","You're not allergic to anything.",["No, I'm not.","Yes, I'm not."],'This one matters. The fact is negative, so say <b>no</b>.'],
+ ["You don't smoke?","You don't smoke.",["No, I don't.","Yes, I don't."],'If the doctor hears "yes", they may write down that you smoke.'],
+ ["Haven't you taken this before?",'You have taken it before.',['Yes, I have.','No, I have.'],'You have taken it, so the answer is <b>yes</b>.'],
+ ["You haven't had a fever?","You haven't had one.",["No, I haven't.","Yes, I haven't."],'<b>No</b> and <b>haven\'t</b> go together.'],
+ ["You're not taking any other medicine?","You are taking other medicine.",['Yes, I am.',"No, I am."],'You are taking something, so say <b>yes</b>. Then say what it is.'],
+ ['Do you mind if I take your blood pressure?',"It's fine with you.",['No, go ahead.','Yes, go ahead.'],'"Mind" means "be bothered by". It doesn\'t bother you, so <b>no</b>.'],
+ ["Doesn't it hurt when I press here?","It doesn't hurt.",["No, it doesn't.","Yes, it doesn't."],"The fact is \"it doesn't hurt\", so start with <b>no</b>."],
+ ["Didn't the tablets help?",'They did help.',['Yes, they did.','No, they did.'],'They helped, so it\'s <b>yes</b>.'],
+ ["You haven't eaten today, have you?",'You have eaten.',['Yes, I have.','No, I have.'],'You did eat, so say <b>yes</b>, even if the nurse hopes for no.'],
+ ["So you can't bend your knee?","You can't bend it.",["No, I can't.","Yes, I can't."],"You can't, so the answer is <b>no</b>."]],
+GRAM:[
+ ['___ this medicine after dinner.','',['Take','Eat'],'In English you <b>take</b> medicine, even when you swallow it with food.'],
+ ["I've had a cough ___ last week.",'',['since','for'],'"Last week" is a starting point, so use <b>since</b>.'],
+ ["I've ___ a headache.",'',['got','been'],'<b>I\'ve got</b> + a headache, a cold, a fever.'],
+ ["I'm allergic ___ nuts.",'',['to','for','with'],'It\'s always <b>allergic to</b>.'],
+ ['I feel sick. I think I might ___.','',['vomit','overeat'],'"Overeat" only means eat too much. For being sick, say <b>vomit</b>, or "throw up" in casual talk.'],
+ ["I'm not ___ well today.",'',['feeling','condition'],'"My condition is bad" is Konglish. Say <b>I\'m not feeling well</b>.'],
+ ['My throat ___ when I swallow.','',['hurts','is hurt'],'<b>Hurts</b> = there is pain now. "Is hurt" means injured.'],
+ ["I ___ my ankle playing tennis.",'',['twisted','was twisting'],'It happened once and finished, so use the simple past.'],
+ ['I keep ___ at night.','',['coughing','to cough'],'After <b>keep</b>, use the <b>-ing</b> form.'],
+ ['Do I take it before or after ___?','',['eating','eat'],'After <b>before</b> and <b>after</b>, use a noun or the -ing form.'],
+ ["It's much better ___ yesterday.",'',['than','then'],'Comparing two things? Use <b>than</b>. "Then" is about time.'],
+ ['How ___ should I take these?','',['often','much time'],'<b>How often</b> asks how many times: twice a day, every six hours.'],
+ ['I need something ___ a sore throat.','',['for','to'],'<b>Something for</b> + the problem.'],
+ ['Should I stay ___ work tomorrow?','',['home from','at home of'],'<b>Stay home from</b> work or school.']],
+DETAILS:[
+ ['Take one tablet twice a day.','How many tablets is that in one day?',['2','two','2tablets','twotablets'],'2','Once = one time. <b>Twice</b> = two times.'],
+ ['Take two tablets three times a day, after meals.','How many tablets is that in one day?',['6','six','6tablets','sixtablets'],'6','Two tablets, three times. If you ever need to do sums, check with the pharmacist.'],
+ ['Use the cream for seven days, then stop.','How many days?',['7','seven','7days','sevendays','1week','aweek'],'7 days','"For seven days, then stop" is one full week.'],
+ ["Don't take more than four in twenty-four hours.",'What is the most you can take in 24 hours?',['4','four'],'4','"No more than" and "don\'t take more than" both give the maximum.'],
+ ['Take it half an hour before breakfast.','Is it before or after food?',['before','beforefood','beforebreakfast','beforeeating'],'Before','You\'ll also hear "on an empty stomach", which means before you eat.'],
+ ['Put two drops in the left eye at bedtime.','Which eye?',['left','lefteye'],'Left','<b>L</b>eft and <b>r</b>ight matter here. Point to the side to check.'],
+ ["It'll be ready in fifteen minutes.",'How many minutes?',['15','fifteen','15minutes','15mins'],'15','fif<b>TEEN</b> is stressed at the end. <b>FIF</b>ty is stressed at the start.'],
+ ['That comes to thirty-one sixty.','How much is it?',['3160','3160dollars'],'$31.60','31 dollars and 60 cents. The words "dollars" and "cents" are left out.'],
+ ["Your blood test's on Thursday the thirtieth.",'What date is it?',['30','thursday30','thu30','30thursday'],'Thursday the 30th','<b>THIR</b>tieth is stressed at the start. thir<b>TEEN</b>th is stressed at the end.'],
+ ["Don't eat anything after ten the night before.",'What time do you stop eating?',['10','ten','10pm','1000','1000pm','2200'],'10 pm','"The night before" means the evening before your test.'],
+ ["Come back and see me in a fortnight.",'How many weeks is that?',['2','two','2weeks','twoweeks'],'2 weeks','A <b>fortnight</b> is two weeks. You\'ll hear it all the time in Australia.'],
+ ["Your temperature's thirty-eight point four.",'What is the temperature?',['384','384c','384degrees'],'38.4','Say the dot as "point": thirty-eight <b>point</b> four.'],
+ ['Keep it in the fridge once you open it.','Where do you keep it after opening?',['fridge','infridge','refrigerator','inrefrigerator'],'In the fridge','"<b>Once</b> you open it" means after you open it.'],
+ ["You've got two repeats left on this script.",'How many more times can you collect it?',['2','two','2times','twotimes','twice'],'2','A <b>repeat</b> lets you get the same medicine again. A <b>script</b> is a prescription.'],
+ ['The specialist is Doctor Bourke. B for Bravo, O, U, R, K, E.',"What is the specialist's surname?",['bourke','drbourke','doctorbourke'],'Bourke','Many surnames sound the same but are spelt differently, so always check.'],
+ ["You're in room six. It's down the hall, second door on the right.",'Which room?',['6','six','room6','roomsix'],'Room 6','You heard two numbers. "Second" is the door, not the room.'],
+ ['Your appointment has moved from half past two to ten past three.','What is the new time?',['310','310pm','1510'],'3:10','With "from... to...", the <b>second</b> time is the new one.'],
+ ['Shake the bottle well before you use it.','What do you do first?',['shake','shakeit','shakebottle','shakebottlewell','shakewell'],'Shake it','On labels you\'ll see the short form: "Shake well before use".']],
+SPELL:[
+ ['medicine','Have you taken this ___ before?','The middle is <b>i</b>, though many people don\'t say it: med-<b>i</b>-cine.'],
+ ['prescription','Here is my ___.','It starts <b>pre</b>, not "per".'],
+ ['pharmacy','The ___ is next to the clinic.','<b>ph</b> makes the f sound.'],
+ ['symptoms','My ___ started on Monday.','There is a <b>y</b>, then <b>mp</b>: s<b>ymp</b>toms.'],
+ ['cough','I have a dry ___.','<b>ough</b> says "off" here.'],
+ ['throat','My ___ is sore.','<b>thr</b> + <b>oat</b>.'],
+ ['stomach','I have a ___ ache.','The <b>ch</b> sounds like k.'],
+ ['headache','I woke up with a ___.','<b>head</b> + <b>ache</b>. The ch sounds like k.'],
+ ['temperature','The nurse took my ___.','Don\'t lose the middle: temp-<b>era</b>-ture.'],
+ ['allergic',"I'm ___ to cats.",'Double <b>l</b>, one <b>r</b>.'],
+ ['tablet','Take one ___ with water.','One <b>b</b>, one <b>l</b>.'],
+ ['breathe','It hurts when I ___ in.','The verb has an <b>e</b> at the end. "Breath" is the noun.',{breath:'"Breath" is the noun: "a deep breath". The verb is <b>breathe</b>.'}],
+ ['dizzy','I feel a bit ___ when I stand up.','Double <b>z</b>.'],
+ ['swollen','My ankle is ___.','Double <b>l</b>, ending in <b>en</b>.'],
+ ['specialist','I need to see a ___.','<b>special</b> + <b>ist</b>.'],
+ ['certificate','I need a medical ___ for work.','It starts with <b>c</b>, and ends in <b>-ate</b>.'],
+ ['diarrhoea','He has had ___ since last night.','A famously hard one: dia-<b>rrh</b>-<b>oea</b>. You can say "an upset stomach" instead.',{diarrhea:"That's the American spelling. In Australia we write <b>diarrhoea</b>."}],
+ ['pain','The ___ is on my left side.','<b>ai</b> in the middle. "Pane" is glass in a window.'],
+ ['infection','The doctor said it was an ear ___.','<b>infect</b> + <b>ion</b>.'],
+ ['injury','It was only a small ___.','One <b>j</b>, then <b>ury</b>.']],
+RESCUE:['Sorry, what does that mean?','Could you write that down for me, please?','Can I just check I understood?',"I don't know the word, but it feels like this."],
+MISSIONS:['Read one medicine label at home aloud and look up any new words','Say aloud, in two sentences, what you would tell a doctor about an old cold','Write a card for your wallet with your allergies and medicines in English'],
+key:'doctor1',title:'At the doctor',sub:'Explain, understand and ask.',card:'Clinic and pharmacy visits',voice:'glassy',order:[0,1,2,3,4,5,6,7],
+note:'This practises English, not medicine. The people and instructions are made up, so follow your own doctor, pharmacist and label. In an emergency, call Triple Zero (000).',
+feel:'How do you feel about talking to a doctor in English?',after:'How do you feel about talking to a doctor now?',hello:['Hear the doctor say hello','Hi, come in and take a seat.'],copy:'the speaker',quick:'A doctor, nurse or pharmacist says something.',says:'They say...',uses:'Phrases you might hear',talking:"They're talking...",spoke:'(They spoke)',odd:'Something you didn\'t expect',dname:'instructions and details'};
+const PACKS={fence:FENCE,phone:PHONE,doctor:DOCTOR};
+let P,cur,CHATS,QUICK,SURP,YESNO,GRAM,SPELL,DETAILS,RESCUE,MISSIONS,BANK,STEPS;
+function use(id){cur=PACKS[id]?id:'fence';P=PACKS[cur];({CHATS,QUICK,SURP,YESNO,GRAM,SPELL,DETAILS,RESCUE,MISSIONS}=P);STEPS=P.order.map(i=>NAMES[i]);
+ BANK={q:[QUICK,5],x:[SURP,1],y:[YESNO,3],g:[GRAM,3],s:[SPELL,5]};if(DETAILS.length)BANK.d=[DETAILS,5]}
+
+/* ---------- state ---------- */
+const fresh=()=>({step:0,before:0,after:0,round:0,mission:-1,chat:0,sp:{},fx:{},seen:{},set:{}});
+let S=fresh(),run=0;
+const save=()=>{try{localStorage.setItem(P.key,JSON.stringify(S));localStorage.setItem('situation',cur)}catch{}};
+const load=()=>{S=fresh();try{Object.assign(S,JSON.parse(localStorage.getItem(P.key)||'{}'))}catch{}};
+{let c;try{c=localStorage.getItem('situation')}catch{}use(c);load()}
+self.claude?.hot?.snapshot?.(()=>({cur,S}));
+// Each bank deals missed items first, then new ones, then those seen longest ago. Items are keyed by their first string.
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function deal(k){const [b,n]=BANK[k],ids=b.map(x=>x[0]),now=S.set[k]||[],old=(S.seen[k]||[]).filter(i=>ids.includes(i)),bad=k==='s'?S.sp:S.fx;
+ const order=[...shuf(ids.filter(i=>bad[i]&&!now.includes(i))).slice(0,2),...shuf(ids.filter(i=>!old.includes(i)&&!now.includes(i))),...old,...ids];
+ S.set[k]=[...new Set(order)].slice(0,n);save()}
+const items=k=>{const [b,n]=BANK[k];if(S.set[k]?.length!==n||!S.set[k].every(i=>b.some(x=>x[0]===i)))deal(k);return S.set[k].map(i=>b.find(x=>x[0]===i))};
+const did=(k,id)=>{S.seen[k]=(S.seen[k]||[]).filter(i=>i!==id).concat(id);save()};
+
+/* ---------- Robin's voice ---------- */
+let T=null,dead=false;const ttsReady=(self.claude?.use?self.claude.use('tts'):Promise.resolve(null)).then(t=>{T=t;voices();return t}).catch(()=>null);
+const syn=self.speechSynthesis;let V=null;
+function voices(){const a=syn?.getVoices()||[];const by=l=>a.find(v=>v.lang.replace('_','-').startsWith(l));V=by('en-AU')||by('en-GB')||by('en')||null;
+ $('#v-note').hidden=!!(T&&!dead)||!!V}
+syn?.addEventListener?.('voiceschanged',voices);
+const talk=on=>document.body.classList.toggle('talking',on);
+function device(text,slow){return new Promise(r=>{if(!syn||!V)return r(false);syn.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=V;u.lang=V.lang;u.rate=slow?.7:1;let ok=0;const end=()=>{if(!ok){ok=1;clearTimeout(k);r(true)}};const k=setTimeout(end,3000+text.length*(slow?150:100));u.onend=u.onerror=end;syn.speak(u)})}
+async function say(text,slow){hush();const me=run;talk(true);let ok=false;
+ await Promise.race([ttsReady,wait(1500)]);
+ if(me!==run)return false;
+ if(T&&!dead){try{await T.speak(text,{voice:P.voice,rate:slow?.7:1,language:'en'});ok=true}catch(e){if(me!==run)return false;if(e?.code==='not_granted'){dead=true;voices()}}}
+ if(!ok&&me===run)ok=await device(text,slow);
+ if(me===run)talk(false);return ok}
+function hush(){try{T?.stop()?.catch?.(()=>{})}catch{}syn?.cancel();talk(false)}
+/* ---------- speaking turns ---------- */
+// The countdown is a nudge: running out never ends the turn.
+function turn(host,{limit=0}={}){
+ const me=run,t0=performance.now();
+ host.innerHTML=`<div class="turn">${limit?`<div class="num" aria-hidden="true">${limit}</div>`:''}<div><b>${limit?'Your turn. Start talking.':'Say the line aloud.'}</b></div><button class="go">I've said it</button></div>`;
+ const num=$('.num',host),msg=$('b',host);
+ return new Promise(res=>{const end=ok=>{clearInterval(k);host.innerHTML='';res(ok)};
+  const k=setInterval(()=>{if(me!==run)return end(false);if(!limit)return;const left=limit-(performance.now()-t0)/1000;
+   if(left<=0){num.textContent='…';num.style.setProperty('--p','0%');msg.textContent='No rush. Take the time you need.'}else{num.textContent=Math.ceil(left);num.style.setProperty('--p',left/limit*100+'%')}},60);
+  $('button',host).onclick=()=>end(true)})}
+
+/* ---------- screens ---------- */
+const st=$('#stage');
+const hear=(t,x='')=>`<button data-say="${t.replace(/"/g,'&quot;')}">Listen</button><button data-say="${t.replace(/"/g,'&quot;')}" data-slow="1">Slowly</button>${x}`;
+st.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b&&!b.disabled)say(b.dataset.say,b.dataset.slow)});
+const replies=(a,tip)=>`<h3>Two natural replies</h3>${a.map(t=>`<div class="row"><p style="flex:1 1 240px">${t}</p><button data-say="${t}">Listen</button></div>`).join('')}<p class="note">${tip}</p>`;
+function pick(id,key){const d=$(id);d.innerHTML=`<div class="pick">${[1,2,3,4,5].map(n=>`<button id="${key}-${n}" aria-label="${n} out of 5" aria-pressed="${S[key]===n}">${n}</button>`).join('')}</div><div class="ends soft"><span>${FEEL[0]}</span><span>${FEEL[1]}</span></div>`;
+ $$('button',d).forEach((b,i)=>b.onclick=()=>{S[key]=i+1;save();$$('button',d).forEach((c,j)=>c.setAttribute('aria-pressed',i===j));if(key==='after')change()})}
+function change(){const c=$('#chg');if(!c||!S.after)return;c.textContent=!S.before?'Saved. Do the lesson again tomorrow and see if it moves.':S.after>S.before?`You started at ${S.before}. Now you're at ${S.after}.`:S.after===S.before?'Same as before, and that\'s normal. It usually takes a few tries.':'Some days feel harder. You still did all that talking.'}
+
+// Hear a line, answer it, then see sample replies. Used by Quick replies and Surprise.
+async function ask(line,a,tip,extra,after){
+ const me=run;$('#q').innerHTML=`<p class="line" id="words" hidden></p><div class="row"><button id="again">Hear it again</button><button id="show">Show the words</button>${extra||''}</div><div id="t"></div><div id="out" style="display:grid;gap:14px"></div>`;
+ $('#words').textContent=line;const show=()=>{$('#words').hidden=false;$('#show').hidden=true};$('#show').onclick=show;
+ let tok=0;const cycle=async slow=>{const mine=++tok;$('#again').disabled=true;$('#t').innerHTML='';const ok=await say(line,slow);if(me!==run||mine!==tok)return;if(!ok)show();
+  const r=await turn($('#t'),{limit:5});if(!r||me!==run)return;show();
+  $('#again').disabled=false;$('#again').textContent='Try again';
+  $('#out').innerHTML=replies(a,tip);after?.()};
+ $('#again').onclick=()=>{$('#out').innerHTML='';cycle(true)};
+ cycle(false)}
+
+const SCREENS=[
+()=>{st.innerHTML=`<h2>Pick a situation</h2><div class="sit">${Object.entries(PACKS).map(([k,x])=>`<button id="s-${k}" aria-pressed="${k===cur}"><b>${x.title}</b><span>${x.card}</span></button>`).join('')}</div><h3>${P.feel}</h3><div id="b4"></div>
+ <p>You'll speak out loud a lot. There are no marks for speaking, and nothing is recorded.</p><p>Each time you start again, you get new questions. Ones you missed will come back.</p>${P.note?`<p class="note">${P.note}</p>`:''}
+ <div class="item"><h3>Check your sound</h3><div class="row"><button data-say="${P.hello[1]}">${P.hello[0]}</button></div></div>`;
+ Object.keys(PACKS).forEach(k=>$('#s-'+k).onclick=()=>{if(k===cur)return;save();use(k);load();go(0,false);$('#s-'+k).focus({preventScroll:true})});
+ pick('#b4','before')},
+()=>{st.innerHTML=`<h2>Say these three lines</h2><p>Listen, then say each line aloud three times. Copy ${P.copy==='Robin'?"Robin's":"the speaker's"} rhythm, not just the words.</p>`+CHATS[S.chat].warm.map(([t,tip])=>`<div class="item"><p class="line">${t}</p><p class="soft">${tip}</p><div class="row">${hear(t)}</div></div>`).join('')},
+()=>{let i=0,Q=items('q');const intro=()=>{st.innerHTML=`<h2>Answer before you translate</h2><p>${P.quick} Try to start talking within <b>5 seconds</b>. Any answer that makes sense is a good answer, even a short one.</p><p class="note"><b>A pattern that always works:</b> answer + one detail + a question back.</p><div class="row"><button class="go" id="s">Start: ${Q.length} lines</button></div>`;$('#s').onclick=one};
+ const one=()=>{run++;hush();const q=Q[i];st.innerHTML=`<h2>${P.says}</h2><p class="soft">Line ${i+1} of ${Q.length}</p><div id="q"></div><div class="row" id="n"></div>`;
+  ask(...q,'',()=>{did('q',q[0]);$('#n').innerHTML=i<Q.length-1?'<button class="go" id="nx">Next line</button>':'<button id="nx">Five more lines</button><p><b>That\'s all five.</b> Do more, or go on to a whole conversation.</p>';$('#nx').onclick=()=>{if(++i>=Q.length){i=0;deal('q');Q=items('q')}one()}})};intro()},
+()=>{const intro=()=>{const r=S.round;st.innerHTML=`<h2>Have the whole chat, three times</h2><p>Pick a chat, then do it three times with less help each time.</p><div class="row">${CHATS.map((c,i)=>`<button id="c${i}" aria-pressed="${i===S.chat}">${c.name}</button>`).join('')}</div><div class="opts">${ROUNDS.map(([a,b],i)=>`<button id="r${i}" aria-pressed="${i===r}">${a}<br><span style="font-weight:400">${b}</span></button>`).join('')}</div><div class="row"><button class="go" id="s">Start this round</button></div>
+  <div class="item"><h3>${P.uses}</h3><ul>${CHATS[S.chat].words.map(([a,b])=>`<li><b>${a}</b>: ${b}</li>`).join('')}</ul></div>`;
+  CHATS.forEach((_,i)=>$('#c'+i).onclick=()=>{S.chat=i;S.round=0;save();intro();$('#c'+i).focus()});
+  ROUNDS.forEach((_,i)=>$('#r'+i).onclick=()=>{S.round=i;save();intro();$('#r'+i).focus()});$('#s').onclick=chat};
+ const chat=async()=>{run++;hush();const me=run,r=S.round;st.innerHTML=`<h2>${ROUNDS[r][0]}</h2><div class="chat" id="c" aria-live="polite"></div><div id="cue"></div><div id="t"></div>`;
+  const add=(t,c)=>{const p=document.createElement('p');p.className=c;p.textContent=t;$('#c').append(p);return p};
+  for(const [them,you,key] of CHATS[S.chat].lines){const b=add(r===2?P.talking:them,'');b.scrollIntoView({block:'nearest'});const ok=await say(them);if(me!==run)return;if(r===2)b.textContent=ok?P.spoke:them;
+   $('#cue').innerHTML=r===2?'':`<p class="soft">${r?'Use these words:':'You say:'}</p><p class="line">${r?key:you}</p>`;
+   const p=turn($('#t'),{limit:r?5:0});await wait(80);$('#t').scrollIntoView({block:'nearest'});const x=await p;if(!x||me!==run)return;$('#cue').innerHTML='';if(r===2)b.textContent=them;
+   add(r?'You answered':you,'me')}
+  $('#t').innerHTML=`<div class="item"><h3>${['Nice. Now try it with less help.','Good. One more, all on your own.','You had a whole conversation with no script.'][r]}</h3><div class="row">${r<2?'<button class="go" id="nr">Next round</button>':''}<button id="rr">Do this round again</button>${r===2?'<button id="nc">Try another chat</button>':''}</div></div>`;if(r===2)$('#nc').onclick=()=>{S.chat=(S.chat+1)%CHATS.length;S.round=0;save();run++;hush();intro();scrollTo(0,0)};
+  if(r<2)$('#nr').onclick=()=>{S.round++;save();chat()};$('#rr').onclick=chat;$('#t').scrollIntoView({block:'nearest'})};intro()},
+()=>{const one=()=>{run++;hush();st.innerHTML=`<h2>${P.odd}</h2><div id="q"></div><div class="row" id="n"></div>`;
+  const q=items('x')[0];ask(...q,'',()=>{did('x',q[0]);$('#n').innerHTML='<button id="nx">Another surprise</button>';$('#nx').onclick=()=>{deal('x');one()}})};
+ st.innerHTML=`<h2>What if you get stuck?</h2><p>Everyone gets stuck sometimes. These phrases buy you time. Say each one aloud, then use one if you need it.</p>${RESCUE.map(t=>`<div class="row"><p class="line" style="flex:1 1 230px;font-size:21px">${t}</p><button data-say="${t}">Listen</button></div>`).join('')}<div class="row"><button class="go" id="s">Surprise me</button></div>`;$('#s').onclick=one},
+()=>{let i=0,D=items('d');const norm=v=>v.toLowerCase().replace(/(\d)(st|nd|rd|th)\b/g,'$1').replace(/\bthe\b/g,'').replace(/[^a-z0-9]/g,'');
+ const one=()=>{const [t,q,ok,ans,tip]=D[i],sound=(T&&!dead)||V;st.innerHTML=`<h2>Catch the details</h2>${i?'':'<p>Listen and type only what the question asks for. Play it as often as you like, just as you can ask someone to repeat it.</p>'}<p class="soft">Detail ${i+1} of ${D.length}</p><p class="line">${q}</p><div class="row">${hear(t)}</div><form id="f" class="row"><input id="sp" type="text" aria-label="${q}" placeholder="Type what you hear" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false"><button class="go">Check</button></form><div id="w" aria-live="polite" style="display:grid;gap:12px">${sound?'':`<p class="note">"${t}"</p>`}</div>`;
+  $('#sp').focus({preventScroll:true});if(sound&&i)say(t);let tries=0;
+  $('#f').onsubmit=e=>{e.preventDefault();const v=norm($('#sp').value);if(!v)return;const good=ok.includes(v);tries++;did('d',t);if(!good)S.fx[t]=1;else if(tries===1)delete S.fx[t];save();
+   if(!good&&tries<2){$('#w').innerHTML='<p><b>Not yet.</b> Say it to yourself: "Sorry, could you repeat that?" Then play it slowly.</p>';$('#sp').select();return}
+   const last=i===D.length-1;$('#sp').disabled=true;$('#f button').disabled=true;$('#w').innerHTML=`<p class="line">${ans}</p><p><b>${good?'Right.':'This is the one.'}</b> They said: "${t}"</p><p class="note">${tip}</p><p>Now say it back aloud, as you would to check it.</p><div class="row"><button class="${last?'':'go'}" id="nx">${last?'Five more details':'Next detail'}</button>${last?'<b>Done. Do more, or go on.</b>':''}</div>`;
+   $('#nx').onclick=()=>{hush();if(++i>=D.length){i=0;deal('d');D=items('d')}one()};$('#nx').focus({preventScroll:true})}};one()},
+()=>{let i=0,F=[...items('y'),...items('g')],W=items('s');const gram=()=>{const [q,fact,o,why]=F[i],full=q.replace('___',o[0]),said=fact?o[0]:full,mix=shuf(o);
+  st.innerHTML=`<h2>${fact?'Yes or no? Follow the facts':'Which one sounds right?'}</h2>${i?'':'<p>In Korean, "yes" (네) can mean "you\'re right". In English, <b>yes</b> goes with a positive fact and <b>no</b> goes with a negative one, however the question is asked.</p>'}<p class="soft">Question ${i+1} of ${F.length}</p>${fact?`<p class="note"><b>The fact:</b> ${fact}</p>`:''}<p class="line">${q.replace('___','______')}</p>${fact?`<div class="row"><button data-say="${q}">Listen</button></div>`:''}<div class="opts">${mix.map(t=>`<button class="o">${t}</button>`).join('')}</div><div id="w" aria-live="polite" style="display:grid;gap:12px"></div>`;
+  $$('.o').forEach((b,j)=>b.onclick=()=>{const good=mix[j]===o[0],k=fact?'y':'g';did(k,q);if(good)delete S.fx[q];else S.fx[q]=1;save();$$('.o').forEach((c,n)=>{c.disabled=true;if(mix[n]===o[0])c.classList.add('yes');else if(n===j)c.classList.add('no')});
+   const last=i===F.length-1;$('#w').innerHTML=`<p><b>${good?'Right.':'Not quite.'}</b> ${why} Now say it aloud: <b>"${said}"</b></p><div class="row"><button data-say="${said}">Listen</button><button class="go" id="nx">${last?'On to spelling':'Next question'}</button>${last?'<button id="mo">Six more questions</button>':''}</div>`;
+   $('#nx').onclick=()=>{hush();if(last){i=0;spell()}else{i++;gram()}};if(last)$('#mo').onclick=()=>{hush();deal('y');deal('g');F=[...items('y'),...items('g')];i=0;gram()}})};
+ const spell=()=>{const [w,s,tip,alt={}]=W[i],full=s.replace('___',w);st.innerHTML=`<h2>Hear it, spell it</h2><p class="soft">Word ${i+1} of ${W.length}</p><p class="line">${s.replace('___','______')}</p><div class="row">${hear(full)}</div><form id="f" class="row"><input id="sp" type="text" aria-label="Type the missing word" placeholder="Missing word" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false"><button class="go">Check</button></form><div id="w" aria-live="polite" style="display:grid;gap:12px"></div>`;
+  $('#sp').focus({preventScroll:true});if(!(T&&!dead)&&!V)$('#w').innerHTML=`<p class="soft">No sound here. Hint: ${w[0]}${' _'.repeat(w.length-1)}</p>`;else say(full);let tries=0;
+  $('#f').onsubmit=e=>{e.preventDefault();const v=$('#sp').value.trim().toLowerCase();if(!v)return;const good=v===w.toLowerCase()||alt[v];tries++;did('s',w);if(!good)S.sp[w]=1;else if(tries===1)delete S.sp[w];save();
+   if(!good&&tries<2){$('#w').innerHTML=`<p><b>Not yet.</b> ${w.length} letters. ${tip.toLowerCase().includes(w.toLowerCase())?'Listen again and try once more.':tip}</p>`;$('#sp').select();return}
+   $('#sp').disabled=true;$('#f button').disabled=true;$('#w').innerHTML=`<p class="line">${w}</p><p><b>${good?'Right.':'This is the one.'}</b> ${alt[v]||tip}</p><div class="row">${i<W.length-1?'<button class="go" id="nx">Next word</button>':'<button id="nx">Five more words</button><b>Done. Do more, or finish up.</b>'}</div>`;const n=$('#nx');if(n){n.onclick=()=>{if(++i>=W.length){i=0;deal('s');W=items('s')}spell()};n.focus({preventScroll:true})}}};gram()},
+()=>{const miss=Object.keys(S.sp);st.innerHTML=`<h2>${P.after}</h2><div id="af"></div><p id="chg" aria-live="polite" style="font-weight:600"></p>
+ <div class="item"><h3>Pick one thing to do today</h3><div class="opts">${MISSIONS.map((m,i)=>`<button id="m${i}" aria-pressed="${S.mission===i}">${m}</button>`).join('')}</div></div>
+ ${miss.length?`<div class="item"><h3>Words that will come back</h3><p class="line" style="font-size:22px">${miss.join(', ')}</p></div>`:''}
+ <div class="item"><h3>Practised so far</h3><ul>${[['q','quick replies'],['x','surprises'],['y','yes or no questions'],['g','grammar questions'],['s','spelling words'],['d',P.dname||'phone details']].filter(([k])=>BANK[k]).map(([k,n])=>`<li>${(S.seen[k]||[]).length} of ${BANK[k][0].length} ${n}</li>`).join('')}</ul></div>`;
+ pick('#af','after');change();MISSIONS.forEach((_,i)=>$('#m'+i).onclick=()=>{S.mission=i;save();MISSIONS.forEach((_,j)=>$('#m'+j).setAttribute('aria-pressed',i===j))})}];
+
+function go(n,top=true){run++;hush();S.step=n;save();document.body.classList.toggle('in',n>0);
+ for(const k in PACKS)$('#art-'+k).toggleAttribute('hidden',k!==cur);$('#title h1').textContent=P.title;$('#title p').textContent=P.sub;
+ $('#nav').innerHTML=STEPS.map((s,i)=>`<button id="n${i}" class="${i<n?'done':''}" ${i===n?'aria-current="step"':''} aria-label="${s}">${s}</button>`).join('');STEPS.forEach((_,i)=>$('#n'+i).onclick=()=>go(i));
+ $('#back').hidden=!n;$('#next').textContent=n===STEPS.length-1?'Start a new set':n?'Next: '+STEPS[n+1]:'Start the lesson';SCREENS[P.order[n]]();if(top){scrollTo(0,0);st.focus({preventScroll:true})}}
+$('#back').onclick=()=>go(S.step-1);
+$('#next').onclick=()=>{if(S.step<STEPS.length-1)return go(S.step+1);const {sp,fx,seen,chat}=S;S=Object.assign(fresh(),{sp,fx,seen,chat:(chat+1)%CHATS.length});for(const k in BANK)deal(k);go(0)};
+addEventListener('pagehide',hush);
+voices();
+const boot=d=>{if(d?.cur){use(d.cur);load();Object.assign(S,d.S)}else if(Number.isInteger(d?.step)){use('fence');load();Object.assign(S,d)}voices();go(Math.min(STEPS.length-1,Math.max(0,S.step|0)),false)};
+self.claude?.hot?.ready?self.claude.hot.ready(boot):boot(self.claude?.hot?.data);
+}
+</script></body></html>
